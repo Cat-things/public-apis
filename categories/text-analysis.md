@@ -2,7 +2,7 @@
 
 # Text Analysis
 
-18 entries, 1 need no key.
+16 entries, 1 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -14,8 +14,6 @@
 | **[ELI](https://nlp.insightera.co.th/docs/v1.0)** | Natural Language Processing Tools for Thai Language | 🔑 `apiKey` | ✅ | ❔ |
 | **[GeoScore](https://geoscoreapi.com)** | Score content for AI search citation readiness with a 0-100 GEO score and 8 structural metrics | 🔑 `apiKey` | ✅ | ✅ |
 | **[Google Cloud Natural](https://cloud.google.com/natural-language/docs/)** | Natural language understanding technology, including sentiment, entity and syntax analysis | 🔑 `apiKey` | ✅ | ❔ |
-| **[Hirak OCR](https://ocr.hirak.site/)** | Image to text -text recognition- from image more than 100 language, accurate, unlimited requests | 🔑 `apiKey` | ✅ | ❔ |
-| **[Hirak Translation](https://translate.hirak.site/)** | Translate between 21 of most used languages, accurate, unlimited requests | 🔑 `apiKey` | ✅ | ❔ |
 | **[Langbly](https://langbly.com/docs)** | Context-aware text translation and language detection for 100+ languages | 🔑 `apiKey` | ✅ | ✅ |
 | **[Lecto Translation](https://rapidapi.com/lecto-lecto-default/api/lecto-translation/)** | Translation API with free tier and reasonable prices | 🔑 `apiKey` | ✅ | ✅ |
 | **[LibreTranslate](https://libretranslate.com/docs)** | Translation tool with 17 available languages | 🆓 none | ✅ | ❔ |

@@ -2,7 +2,7 @@
 
 # Development
 
-254 entries, 132 need no key.
+250 entries, 130 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -101,7 +101,6 @@
 | **[Host.io](https://host.io)** | Domains Data API for Developers | 🔑 `apiKey` | ✅ | ✅ |
 | **[HostDealRadar](https://hostdealradar.com/ai/)** | Source-backed hosting price and provider record lookup | 🆓 none | ✅ | ✅ |
 | **[Hourora](https://hourora.app/en/developers)** | Current time, DST-aware conversion, all IANA zones with clock changes, city and coordinate lookup | 🆓 none | ✅ | ✅ |
-| **[HTTP2.Pro](https://http2.pro/doc/api)** | Test endpoints for client and server HTTP/2 protocol support | 🆓 none | ✅ | ❔ |
 | **[Httpbin](https://httpbin.org/)** | A Simple HTTP Request & Response Service | 🆓 none | ✅ | ✅ |
 | **[Hundredth Run GPU Prices](https://hundredthrun-compute-desk.pages.dev/open-data)** | GPU rental prices from 25 cloud providers with source URLs, as static JSON and CSV, CC BY 4.0 | 🆓 none | ✅ | ✅ |
 | **[Hunter](https://hunter.io/api)** | API for domain search, professional email finder, author finder and email verifier | 🔑 `apiKey` | ✅ | ❔ |
@@ -159,7 +158,6 @@
 | **[Open VSX](https://open-vsx.org/)** | Search and access VS Code extensions from the Open VSX registry | 🆓 none | ✅ | ✅ |
 | **[OpenAPIHub](https://hub.openapihub.com/)** | The All-in-one API Platform | 🔑 `X-Mashape-Key` | ✅ | ❔ |
 | **[OpenApps](https://theopenapps.com/docs/api)** | Rankings, launches and featuring across the ChatGPT, Claude, Cursor and Grok Bot app stores | 🆓 none | ✅ | ✅ |
-| **[OpenGraphr](https://opengraphr.com/docs/1.0/overview)** | Really simple API to retrieve Open Graph data from an URL | 🔑 `apiKey` | ✅ | ❔ |
 | **[OpenQR](https://openqr.uk/api)** | Generate QR codes and manage dynamic (editable) QR codes with scan analytics | 🔑 `apiKey` | ✅ | ✅ |
 | **[Orca Scan](https://orcascan.com/guides/free-barcode-image-api-0e4a4fa6)** | Generate barcode images (QR, Code 128, EAN, Data Matrix and more) in SVG, PNG, JPG or PDF | 🆓 none | ✅ | ✅ |
 | **[OutageDeck](https://outagedeck.com/developers/api)** | Live status and incidents for 170+ cloud and SaaS providers from official feeds | 🆓 none | ✅ | ✅ |
@@ -194,7 +192,6 @@
 | **[SavePage.io](https://www.savepage.io)** | A free, RESTful API used to screenshot any desktop, or mobile website | 🔑 `apiKey` | ✅ | ✅ |
 | **[ScrapeNinja](https://scrapeninja.net)** | Scraping API with Chrome fingerprint and residential proxies | 🔑 `apiKey` | ✅ | ❔ |
 | **[ScraperApi](https://www.scraperapi.com)** | Easily build scalable web scrapers | 🔑 `apiKey` | ✅ | ❔ |
-| **[scraperBox](https://scraperbox.com/)** | Undetectable web scraping API | 🔑 `apiKey` | ✅ | ✅ |
 | **[scrapestack](https://scrapestack.com/)** | Real-time, Scalable Proxy & Web Scraping REST API | 🔑 `apiKey` | ✅ | ❔ |
 | **[ScrapingAnt](https://scrapingant.com)** | Headless Chrome scraping with a simple API | 🔑 `apiKey` | ✅ | ❔ |
 | **[ScrapingBot](https://scrapingbot.io)** | Web scraping, AI extraction, and public TikTok, Instagram, Google and Amazon data as JSON | 🔑 `apiKey` | ✅ | ❌ |
@@ -215,7 +212,6 @@
 | **[Shotanvil](https://shotanvil.com)** | Screenshot, PDF and HTML rendering API with a free tier, API key or x402 auth | 🔑 `apiKey` | ✅ | ❌ |
 | **[Shotkiln](https://shotkiln.com/docs)** | Screenshots, PDFs and Open Graph images from a URL or HTML, with a free tier | 🔑 `apiKey` | ✅ | ✅ |
 | **[Shotlane](https://shotlane.dev/docs)** | Screenshots, PDFs and Markdown of any web page in Chrome, with a free tier | 🔑 `apiKey` | ✅ | ❌ |
-| **[SHOUTCLOUD](http://shoutcloud.io/)** | ALL-CAPS AS A SERVICE | 🆓 none | ❌ | ❔ |
 | **[Site-Shot](https://www.site-shot.com/start/)** | Website screenshots in real Chromium: full-page, country proxies, ad and cookie removal; free plan | 🔑 `apiKey` | ✅ | ❔ |
 | **[SiteIntel](https://siteintel.duckdns.org)** | Extract metadata, tech stack, emails, and screenshots from any URL | 🔑 `apiKey` | ✅ | ❔ |
 | **[SnapRender](https://snap-render.com/docs)** | Website screenshots as PNG, JPEG, WebP or PDF, and page content as markdown, with a free tier | 🔑 `apiKey` | ✅ | ✅ |

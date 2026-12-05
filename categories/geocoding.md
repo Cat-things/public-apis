@@ -2,7 +2,7 @@
 
 # Geocoding
 
-126 entries, 61 need no key.
+124 entries, 60 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -48,13 +48,11 @@
 | **[HackMyIP](https://hackmyip.com/api)** | IP geolocation, ISP and privacy/VPN scoring, email breach checks, DNS and WHOIS lookups | 🆓 none | ✅ | ✅ |
 | **[HelloSalut](https://fourtonfish.com/project/hellosalut-api/)** | Get hello translation following user language | 🆓 none | ✅ | ❔ |
 | **[HERE Maps](https://developer.here.com)** | Create/customize digital maps based on HERE Maps data | 🔑 `apiKey` | ✅ | ❔ |
-| **[Hirak IP to Country](https://iplocation.hirak.site/)** | Ip to location with country code, currency code & currency name, fast response, unlimited requests | 🔑 `apiKey` | ✅ | ❔ |
 | **[Hong Kong GeoData Store](https://geodata.gov.hk/gs/)** | API for accessing geo-data of Hong Kong | 🆓 none | ✅ | ❔ |
 | **[IBGE](https://servicodados.ibge.gov.br/api/docs/)** | Aggregate services of IBGE (Brazilian Institute of Geography and Statistics) | 🆓 none | ✅ | ❔ |
 | **[IP 2 Country](https://ip2country.info)** | Map an IP to a country | 🆓 none | ✅ | ❔ |
 | **[IP Address Details](https://ipinfo.io/)** | Find geolocation with ip address | 🆓 none | ✅ | ❔ |
 | **[IP Geolocation](https://www.abstractapi.com/ip-geolocation-api)** | Geolocate website visitors from their IPs | 🔑 `apiKey` | ✅ | ✅ |
-| **[IP Vigilante](https://www.ipvigilante.com/)** | Free IP Geolocation API | 🆓 none | ✅ | ❔ |
 | **[IP-API.io](https://ip-api.io)** | IP geolocation with VPN/proxy/Tor detection, reputation and risk score | 🔑 `apiKey` | ✅ | ✅ |
 | **[ip-api](https://ip-api.com/docs)** | Find location with IP address or domain | 🆓 none | ❌ | ❔ |
 | **[ip2geo.dev](https://ip2geo.dev)** | Programmatically convert IP addresses into geolocation data | 🔑 `apiKey` | ✅ | ✅ |

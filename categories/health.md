@@ -2,7 +2,7 @@
 
 # Health
 
-52 entries, 35 need no key.
+51 entries, 34 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -20,7 +20,6 @@
 | **[Covid-19 Philippines](https://github.com/Simperfy/Covid-19-API-Philippines-DOH)** | Unofficial Covid-19 Web API for Philippines from data collected by DOH | 🆓 none | ✅ | ✅ |
 | **[COVID-19 Tracker Canada](https://api.covid19tracker.ca/docs/1.0/overview)** | Details on Covid-19 cases across Canada | 🆓 none | ✅ | ❔ |
 | **[COVID-19 Tracker Sri Lanka](https://www.hpb.health.gov.lk/en/api-documentation)** | Provides situation of the COVID-19 patients reported in Sri Lanka | 🆓 none | ✅ | ❔ |
-| **[Covid-19](https://covid19api.com/)** | Covid 19 spread, infection and recovery | 🆓 none | ✅ | ✅ |
 | **[Covid-19](https://github.com/M-Media-Group/Covid-19-API)** | Covid 19 cases, deaths and recovery per country | 🆓 none | ✅ | ✅ |
 | **[Cure Cancer With AI](https://www.curecancerwithai.com/developers)** | Oncology research, clinical trials, FDA approvals, news, and MAMMAL predictions | 🔑 `apiKey` | ✅ | ❌ |
 | **[DailyMed](https://dailymed.nlm.nih.gov/dailymed/app-support-web-services.cfm)** | FDA drug labeling and package insert information | 🆓 none | ✅ | ❔ |

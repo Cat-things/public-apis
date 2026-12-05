@@ -2,7 +2,7 @@
 
 # Cryptocurrency
 
-111 entries, 49 need no key.
+110 entries, 49 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -70,7 +70,6 @@
 | **[Gasrent](https://gasrent.click/api.html)** | TRON energy and bandwidth rental aggregator with public price and health endpoints | 🔑 `apiKey` | ✅ | ✅ |
 | **[Gateio](https://www.gate.io/api2)** | API provides spot, margin and futures trading operations | 🔑 `apiKey` | ✅ | ❔ |
 | **[Gemini](https://docs.gemini.com/rest-api/)** | Cryptocurrencies Exchange | 🆓 none | ✅ | ❔ |
-| **[Hirak Exchange Rates](https://rates.hirak.site/)** | Exchange rates between 162 currency & 300 crypto currency update each 5 min, accurate, no limits | 🔑 `apiKey` | ✅ | ❔ |
 | **[HostDeFi](https://hostdefi.com/docs/api/)** | Free A+–F token-safety grades across Solana and EVM chains | 🆓 none | ✅ | ✅ |
 | **[Huobi](https://huobiapi.github.io/docs/spot/v1/en/)** | Seychelles based cryptocurrency exchange | 🔑 `apiKey` | ✅ | ❔ |
 | **[Hyperliquid Market Data](https://rapidapi.com/theliminalguy/api/hyperliquid-market-data-oi-funding-open-interest)** | Hyperliquid open interest, funding and cross-venue predicted rates per coin | 🔑 `apiKey` | ✅ | ✅ |

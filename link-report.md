@@ -1,6 +1,6 @@
 # Link check report
 
-2685 rows, 89 removed.
+2685 rows, 108 removed.
 
 ## Removed: on a malware or phishing list (0)
 
@@ -101,7 +101,7 @@
 | TrailerAddict | `https://www.traileraddict.com/trailerapi` | HTTP 404 |
 | ODWeather | `http://api.oceandrivers.com/static/docs.html` | HTTP 404 |
 
-## Kept: could not verify (408)
+## Kept: could not verify (407)
 
 | API | URL | Why |
 |:--|:--|:--|
@@ -361,7 +361,6 @@
 | BRAINIALL | `https://github.com/fasuizu-br/brainiall-transcription-skill` | HTTP 403 |
 | ContextFetch | `https://contextfetch.dev/docs` | HTTP 503 |
 | DreamThreads | `https://mydreamthreads.xyz/dream-interpretation-api` | URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismat |
-| Hirak FaceAPI | `https://faceapi.hirak.site/` | HTTP 401 |
 | OpenVisionAPI | `https://openvisionapi.com` | URLError: <urlopen error [Errno 104] Connection reset by peer> |
 | Roboflow Universe | `https://universe.roboflow.com` | HTTP 403 |
 | Bandsintown | `https://app.swaggerhub.com/apis/Bandsintown/PublicAPI/3.0.0` | HTTP 302 |
@@ -514,7 +513,7 @@
 | Meltema | `https://meltema.com/docs` | URLError: <urlopen error [Errno 104] Connection reset by peer> |
 | weather-api | `https://github.com/robertoduessmann/weather-api` | HTTP 403 |
 
-## Kept: redirects to another domain (83)
+## Kept: redirects to another domain (77)
 
 | API | URL | Why |
 |:--|:--|:--|
@@ -522,9 +521,7 @@
 | Signal Lab | `https://signal-lab-jet.vercel.app/mcp` | redirects to signal-lab.qdt.ai |
 | FishWatch | `https://www.fishwatch.gov/developers` | redirects to www.fisheries.noaa.gov |
 | Shikimori | `https://shikimori.one/api/doc` | redirects to shikimori.io |
-| Waifu.pics | `https://waifu.pics/docs` | redirects to sejarahjitu17.com |
 | Iconfinder | `https://developer.iconfinder.com` | redirects to docs.magnific.com |
-| SAWO Labs | `https://sawolabs.com` | redirects to trybrowserling.com |
 | Amanah Sunnah | `https://sunnah.amanahagent.cloud/developers` | redirects to sunnah.llm-kita.com |
 | Charity Search | `http://charityapi.orghunter.com/` | redirects to charityapi.com |
 | SwiftKanban | `https://www.digite.com/knowledge-base/swiftkanban/article/api-for-swift-kanban-web-services/#restapi` | redirects to www.nimblework.com |
@@ -539,12 +536,10 @@
 | CurrencyScoop | `https://currencyscoop.com/api-documentation` | redirects to currencybeacon.com |
 | Postman Echo | `https://www.postman-echo.com` | redirects to www.postman.com |
 | host-t.com | `https://host-t.com` | redirects to dnsviahttp.com |
-| HTTP2.Pro | `https://http2.pro/doc/api` | redirects to northwoodsweekly.com |
 | Hundredth Run GPU Prices | `https://hundredthrun-compute-desk.pages.dev/open-data` | redirects to hundredthrun.com |
 | Icanhazepoch | `https://icanhazepoch.com` | redirects to major.io |
 | IFTTT | `https://platform.ifttt.com/docs/connect_api` | redirects to ifttt.ai |
 | Open Page Rank | `https://www.domcop.com/openpagerank/` | redirects to keywordseverywhere.com |
-| OpenGraphr | `https://opengraphr.com/docs/1.0/overview` | redirects to heine.familiedeelstra.com |
 | ProxyCrawl | `https://proxycrawl.com` | redirects to crawlbase.com |
 | Sheetsu | `https://sheetsu.com/` | redirects to sheetdb.io |
 | Lingua Robot | `https://www.linguarobot.io` | redirects to roboland.io |
@@ -565,14 +560,12 @@
 | SeedFinder | `https://mineseedfinder.vercel.app/seedfinder` | redirects to www.mineseedfinder.com |
 | Actinia Grass GIS | `https://actinia.mundialis.de/api_docs/` | redirects to redocly.github.io |
 | HelloSalut | `https://fourtonfish.com/project/hellosalut-api/` | redirects to stefanbohacek.com |
-| IP Vigilante | `https://www.ipvigilante.com/` | redirects to mukulhaider.com |
 | LocationIQ | `https://locationiq.org/docs/` | redirects to docs.locationiq.com |
 | OnWater | `https://onwater.io/` | redirects to isitwater.com |
 | openrouteservice.org | `https://openrouteservice.org/` | redirects to heigit.org |
 | City, New York Open Data | `https://opendata.cityofnewyork.us/` | redirects to www.nyc.gov |
 | City, Prague Open Data | `http://opendata.praha.eu/en` | redirects to lkod.cz |
 | Open Government, Slovakia | `https://data.gov.sk/en/` | redirects to data.slovensko.sk |
-| Covid-19 | `https://covid19api.com/` | redirects to www.dae.mn |
 | LAPIS | `https://cov-spectrum.ethz.ch/public` | redirects to cov-spectrum.org |
 | freehire | `https://freehire.dev/docs/api` | redirects to freehire.me |
 | Deepcode | `https://www.deepcode.ai` | redirects to snyk.io |
@@ -601,3 +594,28 @@
 | Git.io | `https://github.blog/2011-11-10-git-io-github-url-shortener/` | redirects to blog.github.com |
 | APIXU | `https://www.apixu.com/doc/request.aspx` | redirects to weatherstack.com |
 | Hail History | `https://hail-history-noaa.netlify.app/api-docs.html` | redirects to whathitmyhouse.com |
+
+
+## Removed: hijacked or sketchy (19)
+
+| API | URL | Why |
+|:--|:--|:--|
+| AniAPI | `https://aniapi.com/docs/` | parked-domain redirect script |
+| Waifu.pics | `https://waifu.pics/docs` | now serves gambling spam |
+| SAWO Labs | `https://sawolabs.com` | domain now serves unrelated content |
+| Hirak Exchange Rates | `https://rates.hirak.site/` | parked-domain redirect script |
+| HTTP2.Pro | `https://http2.pro/doc/api` | now serves gambling spam |
+| OpenGraphr | `https://opengraphr.com/docs/1.0/overview` | domain now serves unrelated content |
+| scraperBox | `https://scraperbox.com/` | now serves gambling spam |
+| SHOUTCLOUD | `http://shoutcloud.io/` | now serves gambling spam |
+| Fun Fact | `https://api.aakhilv.me` | parked-domain redirect script |
+| Techy | `https://techy-api.vercel.app/` | forwards to an unrelated blogspot page |
+| Chuck Norris Database | `http://www.icndb.com/api/` | now serves gambling spam |
+| Tronald Dump | `https://www.tronalddump.io/` | now serves gambling spam |
+| Hirak IP to Country | `https://iplocation.hirak.site/` | parked-domain redirect script |
+| IP Vigilante | `https://www.ipvigilante.com/` | now serves gambling spam |
+| Covid-19 | `https://covid19api.com/` | domain now serves unrelated content |
+| Hirak FaceAPI | `https://faceapi.hirak.site/` | parked-domain redirect script |
+| Hirak OCR | `https://ocr.hirak.site/` | parked-domain redirect script |
+| Hirak Translation | `https://translate.hirak.site/` | parked-domain redirect script |
+| Drivet URL Shortener | `https://wiki.drivet.xyz/en/url-shortener/add-links` | parked-domain redirect script |

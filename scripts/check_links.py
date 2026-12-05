@@ -17,6 +17,29 @@ LISTS = {
 }
 SHARED = {"github.com", "gitlab.com", "docs.google.com", "sites.google.com", "drive.google.com",
           "raw.githubusercontent.com", "pastebin.com", "telegra.ph", "getpocket.com", "rapidapi.com", "www.postman.com", "documenter.getpostman.com"}
+# Domains found taken over (gambling spam, parking redirects, unrelated content).
+HIJACKED = {
+    "waifu.pics": "now serves gambling spam",
+    "http2.pro": "now serves gambling spam",
+    "www.ipvigilante.com": "now serves gambling spam",
+    "scraperbox.com": "now serves gambling spam",
+    "shoutcloud.io": "now serves gambling spam",
+    "www.icndb.com": "now serves gambling spam",
+    "www.tronalddump.io": "now serves gambling spam",
+    "aniapi.com": "parked-domain redirect script",
+    "rates.hirak.site": "parked-domain redirect script",
+    "iplocation.hirak.site": "parked-domain redirect script",
+    "faceapi.hirak.site": "parked-domain redirect script",
+    "ocr.hirak.site": "parked-domain redirect script",
+    "translate.hirak.site": "parked-domain redirect script",
+    "api.aakhilv.me": "parked-domain redirect script",
+    "wiki.drivet.xyz": "parked-domain redirect script",
+    "techy-api.vercel.app": "forwards to an unrelated blogspot page",
+    "sawolabs.com": "domain now serves unrelated content",
+    "opengraphr.com": "domain now serves unrelated content",
+    "covid19api.com": "domain now serves unrelated content",
+}
+PARKED = re.compile(r"location\.replace\('[^']*\?ch=1&js=")
 ROW = re.compile(r"^\| \[(.*?)\]\(\s*(\S+?)\s*\)\s*\|")
 
 def get(url, timeout=20):
@@ -45,6 +68,8 @@ def check(url):
     for attempt in range(2):
         try:
             with get(url) as r:
+                if PARKED.search(r.read(4000).decode("utf-8", "replace")):
+                    return ("dead", "parked-domain redirect script", host)
                 final = (urlsplit(r.geturl()).hostname or "").lower()
                 return ("ok", str(r.status), final)
         except urllib.error.HTTPError as e:
@@ -64,6 +89,8 @@ def main():
     for url in {u for _, u in rows.values()}:
         host = (urlsplit(url).hostname or "").lower()
         hits = [n for n, s in lists.items() if host in s and host not in SHARED]
+        if host in HIJACKED:
+            hits.append(HIJACKED[host])
         if hits:
             bad[url] = ", ".join(hits)
     todo = sorted({u for _, u in rows.values() if u.startswith(("http://", "https://")) and u not in bad})
@@ -85,7 +112,7 @@ def main():
              if u in res and res[u][0] == "ok"
              and res[u][2].split(".")[-2:] != (urlsplit(u).hostname or "").lower().split(".")[-2:]]
     report = ["# Link check report", "", f"{len(rows)} rows, {len(drop)} removed.", ""]
-    report += section("Removed: on a malware or phishing list", flagged) + section("Removed: dead", gone)
+    report += section("Removed: blocklisted or hijacked", flagged) + section("Removed: dead", gone)
     report += section("Kept: could not verify", review) + section("Kept: redirects to another domain", moved)
     (ROOT / "link-report.md").write_text("\n".join(report), encoding="utf-8")
     (ROOT / "UPSTREAM.md").write_text("\n".join(l for i, l in enumerate(lines) if i not in drop), encoding="utf-8")

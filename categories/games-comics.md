@@ -2,7 +2,7 @@
 
 # Games & Comics
 
-119 entries, 76 need no key.
+117 entries, 74 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -19,7 +19,6 @@
 | **[CardZ Marketcap](https://cardzmarketcap.com/data)** | Daily PSA 10 market cap, prices and population for Pokémon and One Piece cards | 🆓 none | ✅ | ✅ |
 | **[CheapShark](https://www.cheapshark.com/api)** | Steam/PC Game Prices and Deals | 🆓 none | ✅ | ✅ |
 | **[Chess.com](https://www.chess.com/news/view/published-data-api)** | Chess.com read-only REST API | 🆓 none | ✅ | ❔ |
-| **[Chuck Norris Database](http://www.icndb.com/api/)** | Jokes | 🆓 none | ❌ | ❔ |
 | **[Clash of Clans](https://developer.clashofclans.com)** | Clash of Clans Game Information | 🔑 `apiKey` | ✅ | ❔ |
 | **[Clash Royale](https://developer.clashroyale.com)** | Clash Royale Game Information | 🔑 `apiKey` | ✅ | ❔ |
 | **[Comic Vine](https://comicvine.gamespot.com/api/documentation)** | Comics | 🆓 none | ✅ | ❔ |
@@ -113,7 +112,6 @@
 | **[TETR.IO](https://tetr.io/about/api/)** | TETR.IO Tetra Channel API | 🆓 none | ✅ | ❔ |
 | **[The Board Game Database](https://docs.theboardgamedb.com/)** | Board games in 7 languages: players, play time, designers, publishers, awards and rules | 🆓 none | ✅ | ✅ |
 | **[TickerMint](https://tickermint.cards/developers)** | Daily card prices and history for Pokémon, One Piece, Lorcana, Riftbound, Yu-Gi-Oh and Gundam | 🆓 none | ✅ | ❌ |
-| **[Tronald Dump](https://www.tronalddump.io/)** | The dumbest things Donald Trump has ever said | 🆓 none | ✅ | ❔ |
 | **[Unicum](https://unicum.gg/docs)** | World of Tanks player, clan and tank stats, ratings and leaderboards for EU, NA and Asia | 🆓 none | ✅ | ✅ |
 | **[Universalis](https://universalis.app/docs/index.html)** | Final Fantasy XIV market board data | 🆓 none | ✅ | ✅ |
 | **[Valo.Data](https://valotcg.com/developers/api/pokemon)** | Pokémon TCG cards in EN/FR/JA/ZH, Cardmarket, US market and eBay prices, PSA populations, 14 TCGs | 🔑 `apiKey` | ✅ | ✅ |

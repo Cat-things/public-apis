@@ -1,6 +1,6 @@
 # 📖 Public APIs, but readable
 
-**2,585 entries** across **52 categories**. Pick a category, no endless scrolling.
+**2,566 entries** across **52 categories**. Pick a category, no endless scrolling.
 
 A reformatted fork of [public-apis/public-apis](https://github.com/public-apis/public-apis).
 
@@ -20,20 +20,20 @@ A reformatted fork of [public-apis/public-apis](https://github.com/public-apis/p
 |:--|--:|--:|
 | [**Cloud Storage & File Sharing**](categories/cloud-storage-file-sharing.md) | 20 | 5 |
 | [**Continuous Integration**](categories/continuous-integration.md) | 6 | 0 |
-| [**Development**](categories/development.md) | 254 | 132 |
+| [**Development**](categories/development.md) | 250 | 130 |
 | [**Documents & Productivity**](categories/documents-productivity.md) | 68 | 7 |
 | [**MCP Servers**](categories/mcp-servers.md) | 85 | 48 |
 | [**Open Source Projects**](categories/open-source-projects.md) | 11 | 9 |
 | [**Programming**](categories/programming.md) | 7 | 2 |
 | [**Test Data**](categories/test-data.md) | 34 | 28 |
-| [**URL Shorteners**](categories/url-shorteners.md) | 20 | 10 |
+| [**URL Shorteners**](categories/url-shorteners.md) | 19 | 9 |
 
 ## 🔒 Security & identity
 
 | Category | Entries | No key needed |
 |:--|--:|--:|
 | [**Anti-Malware**](categories/anti-malware.md) | 18 | 3 |
-| [**Authentication & Authorization**](categories/authentication-authorization.md) | 8 | 0 |
+| [**Authentication & Authorization**](categories/authentication-authorization.md) | 7 | 0 |
 | [**Data Validation**](categories/data-validation.md) | 20 | 3 |
 | [**Email**](categories/email.md) | 54 | 17 |
 | [**Phone**](categories/phone.md) | 12 | 2 |
@@ -45,10 +45,10 @@ A reformatted fork of [public-apis/public-apis](https://github.com/public-apis/p
 | Category | Entries | No key needed |
 |:--|--:|--:|
 | [**Animals**](categories/animals.md) | 24 | 20 |
-| [**Anime**](categories/anime.md) | 20 | 11 |
+| [**Anime**](categories/anime.md) | 18 | 10 |
 | [**Art & Design**](categories/art-design.md) | 38 | 23 |
-| [**Entertainment**](categories/entertainment.md) | 20 | 17 |
-| [**Games & Comics**](categories/games-comics.md) | 119 | 76 |
+| [**Entertainment**](categories/entertainment.md) | 18 | 15 |
+| [**Games & Comics**](categories/games-comics.md) | 117 | 74 |
 | [**Music**](categories/music.md) | 42 | 15 |
 | [**Personality**](categories/personality.md) | 24 | 18 |
 | [**Photography**](categories/photography.md) | 37 | 9 |
@@ -62,12 +62,12 @@ A reformatted fork of [public-apis/public-apis](https://github.com/public-apis/p
 | [**Books**](categories/books.md) | 32 | 25 |
 | [**Dictionaries**](categories/dictionaries.md) | 16 | 7 |
 | [**Government**](categories/government.md) | 143 | 102 |
-| [**Machine Learning**](categories/machine-learning.md) | 65 | 14 |
+| [**Machine Learning**](categories/machine-learning.md) | 64 | 14 |
 | [**News**](categories/news.md) | 25 | 6 |
 | [**Open Data**](categories/open-data.md) | 101 | 73 |
 | [**Patent**](categories/patent.md) | 5 | 2 |
 | [**Science & Math**](categories/science-math.md) | 61 | 54 |
-| [**Text Analysis**](categories/text-analysis.md) | 18 | 1 |
+| [**Text Analysis**](categories/text-analysis.md) | 16 | 1 |
 
 ## 💸 Money & work
 
@@ -75,7 +75,7 @@ A reformatted fork of [public-apis/public-apis](https://github.com/public-apis/p
 |:--|--:|--:|
 | [**Blockchain**](categories/blockchain.md) | 21 | 11 |
 | [**Business**](categories/business.md) | 59 | 20 |
-| [**Cryptocurrency**](categories/cryptocurrency.md) | 111 | 49 |
+| [**Cryptocurrency**](categories/cryptocurrency.md) | 110 | 49 |
 | [**Currency Exchange**](categories/currency-exchange.md) | 34 | 18 |
 | [**Finance**](categories/finance.md) | 126 | 47 |
 | [**Jobs**](categories/jobs.md) | 44 | 16 |
@@ -89,8 +89,8 @@ A reformatted fork of [public-apis/public-apis](https://github.com/public-apis/p
 | [**Environment**](categories/environment.md) | 35 | 21 |
 | [**Events**](categories/events.md) | 8 | 4 |
 | [**Food & Drink**](categories/food-drink.md) | 37 | 18 |
-| [**Geocoding**](categories/geocoding.md) | 126 | 61 |
-| [**Health**](categories/health.md) | 52 | 35 |
+| [**Geocoding**](categories/geocoding.md) | 124 | 60 |
+| [**Health**](categories/health.md) | 51 | 34 |
 | [**Sports & Fitness**](categories/sports-fitness.md) | 81 | 33 |
 | [**Transportation**](categories/transportation.md) | 103 | 51 |
 | [**Vehicle**](categories/vehicle.md) | 21 | 11 |

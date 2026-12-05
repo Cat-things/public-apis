@@ -2,7 +2,7 @@
 
 # Machine Learning
 
-65 entries, 14 need no key.
+64 entries, 14 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -28,7 +28,6 @@
 | **[GEN](https://gen.pro/docs#ai-agents)** | Creative AI video engineer for ads, AI UGC and microdramas; free editor and social publishing | 🔑 `apiKey` | ✅ | ✅ |
 | **[Google Gemini](https://ai.google.dev/gemini-api/docs)** | Multimodal generative AI for text, vision, and code generation | 🔑 `apiKey` | ✅ | ❔ |
 | **[Groq](https://console.groq.com/docs/quickstart)** | Fast AI inference API with free tier, supports Llama, Mixtral, Gemma models | 🔑 `apiKey` | ✅ | ✅ |
-| **[Hirak FaceAPI](https://faceapi.hirak.site/)** | Face detection, face recognition with age estimation/gender estimation, accurate, no quota limits | 🔑 `apiKey` | ✅ | ❔ |
 | **[Hugging Face](https://huggingface.co)** | AI model hub with inference API for NLP, computer vision, and audio | 🔑 `apiKey` | ✅ | ✅ |
 | **[Imagga](https://imagga.com/)** | Image Recognition Solutions like Tagging, Visual Search, NSFW moderation | 🔑 `apiKey` | ✅ | ❔ |
 | **[Inferdo](https://rapidapi.com/user/inferdo)** | Computer Vision services like Facial detection, Image labeling, NSFW classification | 🔑 `apiKey` | ✅ | ❔ |
