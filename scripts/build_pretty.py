@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Rebuild README.md + categories/ from UPSTREAM.md.
 
+After syncing, optionally run scripts/check_links.py first to drop dead links.
+
 Resync with upstream:
     git fetch upstream
     git show upstream/master:README.md > UPSTREAM.md
@@ -91,6 +93,7 @@ def main():
                "## Credits", "",
                "All entries come from the [public-apis](https://github.com/public-apis/public-apis) contributors, with sponsorship from [APILayer](https://apilayer.com/). "
                "The original README is kept in [UPSTREAM.md](UPSTREAM.md). [MIT license](LICENSE).", "",
+               "Dead links get removed by [scripts/check_links.py](scripts/check_links.py), see the [link report](link-report.md).", "",
                "To rebuild after syncing, see [scripts/build_pretty.py](scripts/build_pretty.py).", ""]
     (ROOT / "README.md").write_text("\n".join(readme), encoding="utf-8")
 

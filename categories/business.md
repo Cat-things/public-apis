@@ -2,7 +2,7 @@
 
 # Business
 
-60 entries, 20 need no key.
+59 entries, 20 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -47,7 +47,6 @@
 | **[Requstory](https://requstory.com/developers/api/)** | How companies work: teams, processes, ease scores and AI-readiness from public websites | 🔑 `apiKey` | ✅ | ✅ |
 | **[RunDossier](https://rundossier.com/docs/api)** | Pre-meeting briefing on a person from public professional and web sources, as JSON | 🔑 `apiKey` | ✅ | ❌ |
 | **[Seller Fee](https://seller-fee-api.narwhalapis.workers.dev)** | Marketplace and payment fees for Gumroad, Etsy, Stripe and PayPal with net payout breakdowns | 🆓 none | ✅ | ✅ |
-| **[Signaliz](https://signaliz.docs.buildwithfern.com/signaliz-api-public-docs/introduction)** | GTM enrichment, lead generation, email verification, and company signals | 🔑 `apiKey` | ✅ | ❔ |
 | **[Smartsheet](https://smartsheet.redoc.ly/)** | Allows you to programmatically access and Smartsheet data and account information | 🔑 `OAuth` | ✅ | ❌ |
 | **[Softoteca](https://softoteca.com.br/v1)** | Catalog of Brazilian software with the source of each data point and prices in BRL | 🆓 none | ✅ | ✅ |
 | **[Square](https://developer.squareup.com/reference/square)** | Easy way to take payments, manage refunds, and help customers checkout online | 🔑 `OAuth` | ✅ | ❔ |

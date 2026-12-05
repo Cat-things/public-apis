@@ -2,7 +2,7 @@
 
 # Photography
 
-41 entries, 10 need no key.
+37 entries, 9 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -12,8 +12,6 @@
 | **[CompressGIF](https://compressgif.net/docs)** | Compress GIF files or HTTPS URLs with asynchronous jobs and target-size controls | 🔑 `apiKey` | ✅ | ❔ |
 | **[Compresso](https://compresso.space/developers)** | Visually lossless image compression for PNG, JPEG and WebP | 🔑 `apiKey` | ✅ | ❌ |
 | **[CropDen](https://github.com/geektao1024/social-media-image-sizes#json-over-http)** | Image sizes, safe zones and upload limits for 14 social platforms and passport photos | 🆓 none | ✅ | ✅ |
-| **[Dagpi](https://dagpi.xyz)** | Image manipulation and processing | 🔑 `apiKey` | ✅ | ❔ |
-| **[Duply](https://duply.co/docs#getting-started-api)** | Generate, Edit, Scale and Manage Images and Videos Smarter & Faster | 🔑 `apiKey` | ✅ | ✅ |
 | **[DynaPictures](https://dynapictures.com/docs/)** | Generate Hundreds of Personalized Images in Minutes | 🔑 `apiKey` | ✅ | ✅ |
 | **[Flickr](https://www.flickr.com/services/api/)** | Flickr Services | 🔑 `OAuth` | ✅ | ❔ |
 | **[Getty Images](http://developers.gettyimages.com/en/)** | Build applications using the world's most powerful imagery | 🔑 `OAuth` | ✅ | ❔ |
@@ -22,7 +20,6 @@
 | **[Google Photos](https://developers.google.com/photos)** | Integrate Google Photos with your apps or devices | 🔑 `OAuth` | ✅ | ❔ |
 | **[Image Upload](https://apilayer.com/developers/suite)** | Image Optimization | 🔑 `apiKey` | ✅ | ❔ |
 | **[Imgur](https://apidocs.imgur.com/)** | Images | 🔑 `OAuth` | ✅ | ❔ |
-| **[Imsea](https://imsea.herokuapp.com/)** | Free image search | 🆓 none | ✅ | ❔ |
 | **[isGenAI](https://isgenai.com/api)** | Check images, URLs and text for C2PA Content Credentials, AI labels and saved prompts | 🆓 none | ✅ | ❌ |
 | **[Kavel](https://kavel.readthedocs.io/)** | Generate and edit images with AI, no key or account required | 🆓 none | ✅ | ❌ |
 | **[Lightdrift](https://docs.lightdrift.ai)** | Search 1.85M openly licensed images by text or image, with license and attribution per result | 🔑 `apiKey` | ✅ | ❌ |
@@ -43,7 +40,6 @@
 | **[shutterstock](https://api-reference.shutterstock.com/)** | Stock Photos and Videos | 🔑 `OAuth` | ✅ | ❔ |
 | **[Sirv](https://apidocs.sirv.com/)** | Image management solutions like optimization, manipulation, hosting | 🔑 `apiKey` | ✅ | ❔ |
 | **[snapWONDERS](https://snapwonders.com/developers)** | Photo and video forensic analysis, steganography and media format conversion | 🔑 `apiKey` | ✅ | ✅ |
-| **[Tinify.dev](https://tinify.dev/developers)** | Image compression, resize and crop API with usage metadata | 🔑 `apiKey` | ✅ | ❌ |
 | **[Unsplash](https://unsplash.com/developers)** | Photography | 🔑 `OAuth` | ✅ | ❔ |
 | **[Wallhaven](https://wallhaven.cc/help/api)** | Wallpapers | 🔑 `apiKey` | ✅ | ❔ |
 | **[Webdam](https://www.damsuccess.com/hc/en-us/articles/202134055-REST-API)** | Images | 🔑 `OAuth` | ✅ | ❔ |

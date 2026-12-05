@@ -2,7 +2,7 @@
 
 # Food & Drink
 
-38 entries, 19 need no key.
+37 entries, 18 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -31,7 +31,6 @@
 | **[PunkAPI](https://punkapi.com/)** | Brewdog Beer Recipes | 🆓 none | ✅ | ❔ |
 | **[Racion](https://racion.app/developers)** | Weekly meal plans with grocery prices and shopping lists, 22 countries | 🆓 none | ✅ | ✅ |
 | **[RecipeAPI](https://recipeapi.io)** | Recipes, ingredients, nutrition data and cooking instructions | 🔑 `apiKey` | ✅ | ✅ |
-| **[Rustybeer](https://rustybeer.herokuapp.com/)** | Beer brewing tools | 🆓 none | ✅ | ❌ |
 | **[Spoonacular](https://spoonacular.com/food-api)** | Recipes, Food Products, and Meal Planning | 🔑 `apiKey` | ✅ | ❔ |
 | **[Systembolaget](https://api-portal.systembolaget.se)** | Government owned liquor store in Sweden | 🔑 `apiKey` | ✅ | ❔ |
 | **[TacoFancy](https://github.com/evz/tacofancy-api)** | Community-driven taco database | 🆓 none | ❌ | ❔ |

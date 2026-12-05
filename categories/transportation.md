@@ -2,7 +2,7 @@
 
 # Transportation
 
-107 entries, 52 need no key.
+103 entries, 51 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -23,7 +23,6 @@
 | **[Bay Area Rapid Transit](http://api.bart.gov)** | Stations and predicted arrivals for BART | 🔑 `apiKey` | ❌ | ❔ |
 | **[BC Ferries](https://www.bcferriesapi.ca)** | Sailing times and capacities for BC Ferries | 🆓 none | ✅ | ✅ |
 | **[BIC-Boxtech](https://docs.bic-boxtech.org/)** | Container technical detail for the global container fleet | 🔑 `OAuth` | ✅ | ❔ |
-| **[BlaBlaCar](https://dev.blablacar.com)** | Search car sharing trips | 🔑 `apiKey` | ✅ | ❔ |
 | **[Boston MBTA Transit](https://www.mbta.com/developers/v3-api)** | Stations and predicted arrivals for MBTA | 🔑 `apiKey` | ✅ | ❔ |
 | **[Can I enter](https://canienter.com)** | Visa and entry requirements for 199 passports, cited to official sources, verified daily | 🆓 none | ✅ | ✅ |
 | **[CDL Waypoint](https://cdldotguide.com/developers/)** | US DOT physical clinics, CDL schools, state medical card rules and CDL fees as JSON | 🆓 none | ✅ | ✅ |
@@ -41,7 +40,6 @@
 | **[GTFS Scorecard](https://github.com/ChelseaKR/gtfs-scorecard/blob/main/docs/api.md)** | Data-quality grades and prioritized fixes for 2,400+ public transit GTFS feed records | 🆓 none | ✅ | ✅ |
 | **[HaulierScope](https://haulierscope.co.uk/developers)** | Great Britain goods vehicle and PSV operator licences, change history and public inquiries | 🆓 none | ✅ | ✅ |
 | **[Icelandic APIs](http://docs.apis.is/)** | Open APIs that deliver services in or regarding Iceland | 🆓 none | ✅ | ❔ |
-| **[Impala Hotel Bookings](https://docs.impala.travel/docs/booking-api/)** | Hotel content, rates and room bookings | 🔑 `apiKey` | ✅ | ❌ |
 | **[India EV Charging Stations](https://ev-charging-stations-api.vercel.app/docs)** | Directory of public EV charging stations across India with connector and power specs | 🆓 none | ✅ | ✅ |
 | **[Izi](http://api-docs.izi.travel/)** | Audio guide for travellers | 🔑 `apiKey` | ✅ | ❔ |
 | **[Land Transport Authority DataMall, Singapore](https://datamall.lta.gov.sg/content/dam/datamall/datasets/LTA_DataMall_API_User_Guide.pdf)** | Singapore transport information | 🔑 `apiKey` | ❌ | ❔ |
@@ -77,9 +75,7 @@
 | **[Transport for Budapest, Hungary](https://bkkfutar.docs.apiary.io)** | Budapest public transport API | 🆓 none | ✅ | ❔ |
 | **[Transport for Chicago, US](http://www.transitchicago.com/developers/)** | Chicago Transit Authority (CTA) | 🔑 `apiKey` | ❌ | ❔ |
 | **[Transport for Czech Republic](https://www.chaps.cz/eng/products/idos-internet)** | Czech transport API | 🆓 none | ✅ | ❔ |
-| **[Transport for Denver, US](http://www.rtd-denver.com/gtfs-developer-guide.shtml)** | RTD | 🆓 none | ❌ | ❔ |
 | **[Transport for Finland](https://digitransit.fi/en/developers/ )** | Finnish transport API | 🆓 none | ✅ | ❔ |
-| **[Transport for Germany](http://data.deutschebahn.com/dataset/api-fahrplan)** | Deutsche Bahn (DB) API | 🔑 `apiKey` | ❌ | ❔ |
 | **[Transport for Grenoble, France](https://www.mobilites-m.fr/pages/opendata/OpenDataApi.html)** | Grenoble public transport | 🆓 none | ❌ | ❌ |
 | **[Transport for Hessen, Germany](https://opendata.rmv.de/site/start.html)** | RMV API (Public Transport in Hessen) | 🆓 none | ✅ | ❔ |
 | **[Transport for Honolulu, US](http://hea.thebus.org/api_info.asp)** | Honolulu Transportation Information | 🔑 `apiKey` | ❌ | ❔ |

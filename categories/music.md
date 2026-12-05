@@ -2,7 +2,7 @@
 
 # Music
 
-43 entries, 16 need no key.
+42 entries, 15 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -19,7 +19,6 @@
 | **[Genius](https://docs.genius.com/)** | Crowdsourced lyrics and music knowledge | 🔑 `OAuth` | ✅ | ❔ |
 | **[Genrenator](https://binaryjazz.us/genrenator-api/)** | Music genre generator | 🆓 none | ✅ | ❔ |
 | **[Hearthis](https://hearthis.at/api/)** | Music and DJ mixes: tracks, profiles, sets, groups, genres and search | 🆓 none | ✅ | ✅ |
-| **[iTunes Search](https://affiliate.itunes.apple.com/resources/documentation/itunes-store-web-service-search-api/)** | Software products | 🆓 none | ✅ | ❔ |
 | **[Jamendo](https://developer.jamendo.com/v3.0/docs)** | Music | 🔑 `OAuth` | ✅ | ❔ |
 | **[JioSaavn](https://github.com/cyberboysumanjay/JioSaavnAPI)** | API to retrieve song information, album meta data and many more from JioSaavn | 🆓 none | ✅ | ❔ |
 | **[KKBOX](https://developer.kkbox.com)** | Get music libraries, playlists, charts, and perform out of KKBOX's platform | 🔑 `OAuth` | ✅ | ❔ |

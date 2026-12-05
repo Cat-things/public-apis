@@ -2,7 +2,7 @@
 
 # Cryptocurrency
 
-117 entries, 54 need no key.
+111 entries, 49 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -12,18 +12,15 @@
 | **[Alpha (Mossland)](https://alpha.moss.land/developers)** | Korean crypto channel stance + RAG Q&A + canonical entity/topic/event store | 🆓 none | ✅ | ✅ |
 | **[AlphaGrowth](https://alphagrowth.io/openapi.json)** | Crypto project metrics, community growth, funding rounds, investors, chains, fees and DAO treasuries | 🆓 none | ✅ | ❌ |
 | **[BaniPool](https://banipool.com/docs/api)** | Multichain DEX liquidity pools (Uniswap, Aerodrome, Orca, Raydium) with TVL, volume and fee APR | 🆓 none | ✅ | ❌ |
-| **[bilbop](https://api.bilbop.org)** | Solana USDC x402 pay-per-call tools for agents: SPL mint info, token brief, text summarize, Piper TTS, brand feedback | 🆓 none | ✅ | ✅ |
 | **[Binance](https://github.com/binance/binance-spot-api-docs)** | Exchange for Trading Cryptocurrencies based in China | 🔑 `apiKey` | ✅ | ❔ |
 | **[Bitcambio](https://nova.bitcambio.com.br/api/v3/docs#a-public)** | Get the list of all traded assets in the exchange | 🆓 none | ✅ | ❔ |
 | **[Bitcoin Halving](https://why21million.com/halving-api/)** | Halving era, block reward, and schedule arithmetic for any Bitcoin block height | 🆓 none | ✅ | ✅ |
 | **[BitcoinAverage](https://apiv2.bitcoinaverage.com/)** | Digital Asset Price Data for the blockchain industry | 🔑 `apiKey` | ✅ | ❔ |
 | **[BitcoinCharts](https://bitcoincharts.com/about/exchanges/)** | Financial and Technical Data related to the Bitcoin Network | 🆓 none | ✅ | ❔ |
-| **[BitcoinYield](https://bitcoinyield.co/docs)** | Live yields on BTC, ETH and stablecoins across DeFi and CeFi, with an A-D risk grade per offer | 🆓 none | ✅ | ✅ |
 | **[Bitculator](https://bitculator.com/en/documentation/api/v1)** | Crypto prices, OHLCV history, sentiment, technical indicators, exchanges and liquidations | 🔑 `apiKey` | ✅ | ✅ |
 | **[Bitfinex](https://docs.bitfinex.com/docs)** | Cryptocurrency Trading Platform | 🔑 `apiKey` | ✅ | ❔ |
 | **[Bitmex](https://www.bitmex.com/app/apiOverview)** | Real-Time Cryptocurrency derivatives trading platform based in Hong Kong | 🔑 `apiKey` | ✅ | ❔ |
 | **[BitPanda](https://developers.bitpanda.com)** | Cryptocurrency Information | 🔑 `apiKey` | ✅ | ❔ |
-| **[Bittrex](https://bittrex.github.io/api/v3)** | Next Generation Crypto Trading Platform | 🔑 `apiKey` | ✅ | ❔ |
 | **[BlazePhoenix](https://blazephoenix.xyz/api)** | On-chain DEX aggregator quotes and route execution data | 🆓 none | ✅ | ✅ |
 | **[Block Lottos](https://blocklottos.com/openapi.json)** | On-chain lottery, draw history, jackpot and advertising endpoints | 🆓 none | ✅ | ✅ |
 | **[Block](https://block.io/docs/basic)** | Bitcoin Payment, Wallet & Transaction Data | 🔑 `apiKey` | ✅ | ❔ |
@@ -57,7 +54,6 @@
 | **[Cosmos Pay](https://dev.cosmospay.lat/docs/api/)** | Stablecoin payment links, checkout and swaps on Stellar, Solana and Monad | 🔑 `apiKey` | ✅ | ❌ |
 | **[CryptAPI](https://docs.cryptapi.io/)** | Cryptocurrency Payment Processor | 🆓 none | ✅ | ❔ |
 | **[CryptingUp](https://www.cryptingup.com/apidoc/#introduction)** | Cryptocurrency data | 🆓 none | ✅ | ❔ |
-| **[Crypto Vision](https://cryptocurrency.cv/developers)** | Free crypto news aggregator with market context, JSON REST and RSS | 🆓 none | ✅ | ✅ |
 | **[CryptoCompare](https://www.cryptocompare.com/api#)** | Cryptocurrencies Comparison | 🆓 none | ✅ | ❔ |
 | **[CryptoDataAPI](https://cryptodataapi.com/api/docs)** | Prices, derivatives, funding, liquidations, Hyperliquid, ETF flows, volatility index and regimes | 🔑 `apiKey` | ✅ | ❌ |
 | **[CryptoKeyhole](https://cryptokeyhole.com/data-access/)** | On-chain and market metrics for Bitcoin, Ethereum and more, computed from self-hosted nodes | 🆓 none | ✅ | ❌ |
@@ -85,12 +81,10 @@
 | **[Kraken](https://docs.kraken.com/exchange/guides/rest/introduction)** | Cryptocurrencies Exchange | 🔑 `apiKey` | ✅ | ❔ |
 | **[KuCoin](https://docs.kucoin.com/)** | Cryptocurrency Trading Platform | 🔑 `apiKey` | ✅ | ❔ |
 | **[Leverage Ceiling](https://signalcheckerhq.org/leverage-ceiling/)** | Daily highest leverage that 99% of real entries survived, 12 coins | 🆓 none | ✅ | ✅ |
-| **[Localbitcoins](https://localbitcoins.com/api-docs/)** | P2P platform to buy and sell Bitcoins | 🆓 none | ✅ | ❔ |
 | **[Lucyd](https://lucyd.trade/api-docs)** | Bitcoin Up/Down prediction markets on testnet: markets, trades, positions, order books | 🆓 none | ✅ | ✅ |
 | **[MadeOnSol](https://madeonsol.com/developer)** | Real-time Solana & Robinhood Chain KOL trades, deployer reputation, and DEX activity | 🔑 `apiKey` | ✅ | ✅ |
 | **[MarginPad](https://marginpad.io/free-crypto-api/)** | Crypto futures prices, candles, funding, open interest, long/short and liquidations, 9 exchanges | 🆓 none | ✅ | ✅ |
 | **[Mempool](https://mempool.space/api)** | Bitcoin API Service focusing on the transaction fee | 🆓 none | ✅ | ❌ |
-| **[MercadoBitcoin](https://www.mercadobitcoin.com.br/api-doc/)** | Brazilian Cryptocurrency Information | 🆓 none | ✅ | ❔ |
 | **[Messari](https://messari.io/api)** | Provides API endpoints for thousands of crypto assets | 🆓 none | ✅ | ❔ |
 | **[Mexc](https://www.mexc.com/api-docs)** | Cryptocurrency info, place order | 🔑 `apiKey` | ✅ | ❔ |
 | **[monerometrics](https://monerometrics.net)** | Reorg-aware Monero (XMR) network metrics, mining-pool centralization and chain reorganizations | 🆓 none | ✅ | ✅ |

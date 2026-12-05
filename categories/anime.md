@@ -2,7 +2,7 @@
 
 # Anime
 
-21 entries, 12 need no key.
+20 entries, 11 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -25,7 +25,6 @@
 | **[Shikimori](https://shikimori.one/api/doc)** | Anime discovery, tracking, forum, rates | 🔑 `OAuth` | ✅ | ❔ |
 | **[Studio Ghibli](https://ghibliapi.vercel.app)** | Resources from Studio Ghibli films | 🆓 none | ✅ | ✅ |
 | **[Trace Moe](https://soruly.github.io/trace.moe-api/#/)** | A useful tool to get the exact scene of an anime from a screenshot | 🆓 none | ✅ | ✅ |
-| **[Waifu.im](https://waifu.im/docs)** | Get waifu pictures from an archive of over 4000 images and multiple tags | 🆓 none | ✅ | ✅ |
 | **[Waifu.pics](https://waifu.pics/docs)** | Image sharing platform for anime images | 🆓 none | ✅ | ❌ |
 
 [⬅ All categories](../README.md)

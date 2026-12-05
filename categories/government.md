@@ -2,7 +2,7 @@
 
 # Government
 
-146 entries, 104 need no key.
+143 entries, 102 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -29,7 +29,6 @@
 | **[City, New York Open Data](https://opendata.cityofnewyork.us/)** | New York (US) City Open Data | 🆓 none | ✅ | ❔ |
 | **[City, Prague Open Data](http://opendata.praha.eu/en)** | Prague(CZ) City Open Data | 🆓 none | ❌ | ❔ |
 | **[City, Toronto Open Data](https://open.toronto.ca/)** | Toronto (CA) City Open Data | 🆓 none | ✅ | ✅ |
-| **[Code.gov](https://code.gov)** | The primary platform for Open Source and code sharing for the U.S. Federal Government | 🔑 `apiKey` | ✅ | ❔ |
 | **[Colorado Information Marketplace](https://data.colorado.gov/)** | Colorado State Government Open Data | 🆓 none | ✅ | ❔ |
 | **[ContaCLT](https://contaclt.com/dados/api/)** | Brazilian payroll and labor calculations: net salary, INSS, IRRF, unemployment insurance | 🆓 none | ✅ | ✅ |
 | **[Contratero](https://contratero.es/docs)** | Spanish public tenders and awards from the official PLACSP platform, updated hourly | 🔑 `apiKey` | ✅ | ❌ |
@@ -129,7 +128,6 @@
 | **[OpenStates](https://openstates.org/api/)** | US state legislature bills and lawmakers | 🔑 `apiKey` | ✅ | ❔ |
 | **[Political Polls](https://pushbuild.com/apis/political-polls.html)** | Election vote-intention polls and averages by country, each poll with its release link | 🔑 `apiKey` | ✅ | ❌ |
 | **[PourWire](https://github.com/Tintin-Intellegence-Limited/us-liquor-license-applications#free-json-api)** | New restaurant and bar liquor license applications in 7 US metros (TX, NY, Los Angeles) | 🆓 none | ✅ | ❌ |
-| **[PRC Exam Schedule](https://api.whenisthenextboardexam.com/docs/)** | Unofficial Philippine Professional Regulation Commission's examination schedule | 🆓 none | ✅ | ✅ |
 | **[Probative Legal Marketing Data](https://probativegrowth.com/resources/rules-api/)** | US lawyer advertising rules, court filings, fees and legal-market statistics, sourced, with DOIs | 🆓 none | ✅ | ✅ |
 | **[Radar CNPJ](https://radar-cnpj.com/api/)** | Brazilian companies (CNPJ) lookup and search, with a market check by area and monitoring | 🆓 none | ✅ | ❌ |
 | **[Regulations.gov](https://open.gsa.gov/api/regulationsgov/)** | US federal rulemaking comments and dockets | 🔑 `apiKey` | ✅ | ❔ |
@@ -144,7 +142,6 @@
 | **[Travel Risk](https://travelriskapi.com/docs)** | Government travel advisories, disaster and conflict alerts and country risk scores | 🔑 `apiKey` | ✅ | ✅ |
 | **[UK Companies House](https://developer.company-information.service.gov.uk/)** | UK Companies House Data from the UK government | 🔑 `OAuth` | ✅ | ❔ |
 | **[UK Legislation Changes](https://uk-legal-changes.pages.dev/docs)** | Point-in-time amendment history for UK law | 🆓 none | ✅ | ✅ |
-| **[UK Public Tenders by Trade](https://tools.gptshopltd.com/api/uk-tenders/)** | Live open UK public sector tenders by trade from Find a Tender and Contracts Finder (OGL v3.0) | 🆓 none | ✅ | ✅ |
 | **[US Per Diem](https://us-per-diem-api.narwhalapis.workers.dev)** | GSA lodging and M&IE per diem rates for US cities by ZIP, state and fiscal year | 🆓 none | ✅ | ✅ |
 | **[USAspending.gov](https://api.usaspending.gov/)** | US federal spending data | 🆓 none | ✅ | ❔ |
 | **[Vergabeweiser](https://vergabeweiser.de/api)** | German public tenders and contract awards from open procurement data | 🆓 none | ✅ | ✅ |

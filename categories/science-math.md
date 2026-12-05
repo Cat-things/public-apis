@@ -2,7 +2,7 @@
 
 # Science & Math
 
-64 entries, 57 need no key.
+61 entries, 54 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -38,10 +38,8 @@
 | **[NASA](https://api.nasa.gov)** | NASA data, including imagery | 🆓 none | ✅ | ❌ |
 | **[NCBI E-utilities](https://www.ncbi.nlm.nih.gov/books/NBK25501/)** | Biomedical literature, sequences and gene databases | 🆓 none | ✅ | ✅ |
 | **[Newton](https://newton.vercel.app)** | Symbolic and Arithmetic Math Calculator | 🆓 none | ✅ | ❌ |
-| **[Noctua](https://api.noctuasky.com/api/v1/swaggerdoc/)** | REST API used to access NoctuaSky features | 🆓 none | ✅ | ❔ |
 | **[Numbers](https://math.tools/api/numbers/)** | Number of the day, random number, number facts and anything else you want to do with numbers | 🔑 `apiKey` | ✅ | ❌ |
 | **[OBIS](https://manual.obis.org/access)** | Global marine species occurrence and distribution data | 🆓 none | ✅ | ✅ |
-| **[Ocean Facts](https://oceanfacts.herokuapp.com/)** | Facts pertaining to the physical science of Oceanography | 🆓 none | ✅ | ❔ |
 | **[Oliver's mTOR Atlas](https://mtor-atlas.org/api/)** | Curated mTOR research: studies by evidence type, pathway claims, open questions | 🆓 none | ✅ | ✅ |
 | **[Open Ephemeris](https://openephemeris.com/docs)** | Sub-arcsecond planetary positions, natal charts, transits, and Human Design from NASA JPL DE440 | 🔑 `apiKey` | ✅ | ❌ |
 | **[Open Notify](http://open-notify.org/Open-Notify-API/)** | ISS astronauts, current location, etc | 🆓 none | ❌ | ❌ |
@@ -69,6 +67,5 @@
 | **[VPS Scouter](https://vpsscouter.com/data)** | Weekly VPS prices and specs from 34 providers in CSV and JSON, CC BY 4.0 | 🆓 none | ✅ | ✅ |
 | **[World Bank](https://datahelpdesk.worldbank.org/knowledgebase/topics/125589)** | World Data | 🆓 none | ✅ | ❌ |
 | **[WoRMS](https://www.marinespecies.org/rest/)** | Marine species taxonomy, synonyms and distributions | 🆓 none | ✅ | ❌ |
-| **[xMath](https://x-math.herokuapp.com/)** | Random mathematical expressions | 🆓 none | ✅ | ✅ |
 
 [⬅ All categories](../README.md)

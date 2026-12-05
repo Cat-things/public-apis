@@ -2,7 +2,7 @@
 
 # Finance
 
-128 entries, 49 need no key.
+126 entries, 47 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -71,7 +71,6 @@
 | **[Invoice & Payment ID Validator](https://rapidapi.com/MohamedBahaa/api/invoice-payment-id-validator)** | Validate IBAN, BIC, EU VAT (live VIES), UK VAT and EIN, with a pay/review/hold payee check | 🔑 `apiKey` | ✅ | ❔ |
 | **[Japan Alternative Data (EDINET)](https://vivlica.vivlica.workers.dev/docs/api)** | EDINET filings, large-holding reports and tender offers for Japanese listed companies as JSON | 🔑 `apiKey` | ✅ | ❔ |
 | **[Klarna](https://docs.klarna.com/klarna-payments/)** | Klarna payment and shopping service | 🔑 `apiKey` | ✅ | ❔ |
-| **[KmalServico Gold Price Dataset](https://www.kmalservico.com/data)** | Current gold price per gram at 6 purities for 188 countries, JSON, no auth | 🆓 none | ✅ | ❌ |
 | **[LiquiLens](https://liquilens.in/developers/)** | Public-record bank and lender failure-risk evidence | 🆓 none | ✅ | ✅ |
 | **[Live SEC Form 4 Insider Trades](https://rapidapi.com/crisp-point-studio-crisp-point-studio-default/api/live-sec-form-4-insider-trades)** | Latest SEC Form 4 insider trading filings from EDGAR, by ticker or market-wide | 🔑 `apiKey` | ✅ | ❔ |
 | **[Marketstack](https://marketstack.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers)** | Real-Time, Intraday & Historical Market Data API | 🔑 `apiKey` | ✅ | ❔ |
@@ -124,7 +123,6 @@
 | **[US Mortgage Calculator](https://www.usmortgagecalc.com/developers/api)** | Mortgage payment, amortization, affordability and 50-state property tax data | 🆓 none | ✅ | ✅ |
 | **[USTariffRates](https://api.ustariffrates.com/openapi.json)** | US HTS lookup and origin-specific tariff breakdowns with source context | 🔑 `apiKey` | ✅ | ❔ |
 | **[VAT Validation](https://www.abstractapi.com/vat-validation-rates-api)** | Validate VAT numbers and calculate VAT rates | 🔑 `apiKey` | ✅ | ✅ |
-| **[VoxOdds](https://voxodds.com/api)** | Polymarket and Kalshi odds, all-in executable quotes, EV checks and audited forecast scores | 🆓 none | ✅ | ❌ |
 | **[WallstreetBets](https://dashboard.nbshare.io/apps/reddit/api/)** | WallstreetBets Stock Comments Sentiment Analysis | 🆓 none | ✅ | ❔ |
 | **[Wealthnow](https://app.wealthnow.io/docs/introduction)** | Real-time and historical stock and crypto prices, fundamentals, SEC filings, insider and 13F data | 🔑 `apiKey` | ✅ | ❌ |
 | **[XFINLAB](https://www.xfinlab.com/intelligence-api.html)** | Market events, sentiment, technical analysis and macro data for stocks | 🔑 `apiKey` | ✅ | ❔ |

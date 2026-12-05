@@ -2,7 +2,7 @@
 
 # Shopping
 
-41 entries, 13 need no key.
+40 entries, 13 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -16,7 +16,6 @@
 | **[DeepScout](https://docs.deepscout.ai)** | Scrape product data from any e-shop and match the same products across shops, without EAN | 🔑 `apiKey` | ✅ | ❌ |
 | **[Descripio Amazon Reviews](https://docs.descripio.com)** | Amazon product reviews for 12 marketplaces | 🔑 `apiKey` | ✅ | ❔ |
 | **[Digi-Key](https://www.digikey.com/en/resources/api-solutions)** | Retrieve price and inventory of electronic components as well as place orders | 🔑 `OAuth` | ✅ | ❔ |
-| **[Dummy Products](https://dummyproducts-api.herokuapp.com/)** | An api to fetch dummy e-commerce products JSON data with placeholder images | 🔑 `apiKey` | ✅ | ✅ |
 | **[eBay](https://developer.ebay.com/)** | Sell and Buy on eBay | 🔑 `OAuth` | ✅ | ❔ |
 | **[Etsy](https://www.etsy.com/developers/documentation/getting_started/api_basics)** | Manage shop and interact with listings | 🔑 `OAuth` | ✅ | ❔ |
 | **[EverBee Research](https://research-open-api.everbee.com/docs/swagger.html)** | Etsy listing, shop and keyword analytics: estimated sales, revenue, search volume and competition | 🔑 `apiKey` | ✅ | ✅ |

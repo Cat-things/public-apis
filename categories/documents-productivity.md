@@ -2,7 +2,7 @@
 
 # Documents & Productivity
 
-71 entries, 7 need no key.
+68 entries, 7 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -40,9 +40,7 @@
 | **[KaijuConverter](https://kaijuconverter.com/api-docs)** | Convert 201+ file formats, OCR, PDF/A & exact KB compression | 🆓 none | ✅ | ✅ |
 | **[makesPDF](https://makespdf.com/docs/api)** | Render Markdown or data-filled templates to accessible PDF/UA-1 and PDF/A-2A PDFs; free tier | 🔑 `apiKey` | ✅ | ❌ |
 | **[Mattermost](https://api.mattermost.com/)** | An open source platform for developer collaboration | 🔑 `OAuth` | ✅ | ❔ |
-| **[Mercury](https://mercury.postlight.com/web-parser/)** | Web parser | 🔑 `apiKey` | ✅ | ❔ |
 | **[MiConvert](https://miconvert.com/en/api-docs#marketplace)** | File conversion for 140+ formats incl. 3D/CAD (STEP, IGES, STL), OFD to PDF and WEM; free tier | 🔑 `apiKey` | ✅ | ❔ |
-| **[Monday](https://api.developer.monday.com/docs)** | Programmatically access and update data inside a monday.com account | 🔑 `apiKey` | ✅ | ❔ |
 | **[Notion](https://developers.notion.com/docs/getting-started)** | Integrate with Notion | 🔑 `OAuth` | ✅ | ❔ |
 | **[OCR.Space](https://ocr.space/ocrapi)** | OCR text extraction from images and PDFs with a free tier | 🔑 `apiKey` | ✅ | ❔ |
 | **[Optiic](https://optiic.dev)** | OCR that extracts text from images and PDFs, with optional translation of the result | 🔑 `apiKey` | ✅ | ✅ |
@@ -70,7 +68,6 @@
 | **[TeamSort](https://teamsort.world/developers)** | Create a ranked-choice poll from a text prompt and get a shareable link | 🆓 none | ✅ | ✅ |
 | **[TexToolsAI](https://texttoolsai.org)** | Convert Markdown to sanitized HTML | 🔑 `apiKey` | ✅ | ❔ |
 | **[The Drive AI](https://dev.thedrive.ai/docs)** | Extract and analyze data from 107+ file types and URLs into structured JSON, with a free tier | 🔑 `apiKey` | ✅ | ❔ |
-| **[Thirds](https://thirds.ai/docs/api)** | Create branded PDFs and images from HTML or reusable templates | 🔑 `apiKey` | ✅ | ❌ |
 | **[Todoist](https://developer.todoist.com)** | Todo Lists | 🔑 `OAuth` | ✅ | ❔ |
 | **[Vector Express v2.0](https://vector.express)** | Free vector file converting API | 🆓 none | ✅ | ❌ |
 | **[VendID MRZ](https://vend-id.com/sdk/docs)** | Read passport and ID card MRZ from a photo, ICAO 9303 check digits verified | 🔑 `apiKey` | ✅ | ✅ |

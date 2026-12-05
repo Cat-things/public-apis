@@ -2,7 +2,7 @@
 
 # Machine Learning
 
-68 entries, 15 need no key.
+65 entries, 14 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -14,7 +14,6 @@
 | **[AnswerLine](https://answerline.dev/docs)** | ChatGPT, Gemini, Copilot, AI Mode and Google Search/News results as structured JSON | 🔑 `apiKey` | ✅ | ❔ |
 | **[Audexum](https://audexum.com/docs)** | Speech-to-text in 25 languages and text-to-speech with 43 voices in 32 languages | 🔑 `apiKey` | ✅ | ✅ |
 | **[BRAINIALL](https://github.com/fasuizu-br/brainiall-transcription-skill)** | PT-BR and Spanish audio transcription with diarization and SRT/VTT | 🔑 `apiKey` | ✅ | ✅ |
-| **[Clarifai](https://docs.clarifai.com/api-guide/api-overview)** | Computer Vision | 🔑 `OAuth` | ✅ | ❔ |
 | **[ClipCloud](https://clipcloud.cliplabs.top/docs/)** | Text-to-image generation in 35 styles, prompts in any language, 25 free images a day | 🔑 `apiKey` | ✅ | ❌ |
 | **[Cloudmersive](https://www.cloudmersive.com/image-recognition-and-processing-api)** | Image captioning, face recognition, NSFW classification | 🔑 `apiKey` | ✅ | ✅ |
 | **[Cohere](https://docs.cohere.com/reference/about)** | NLP API for text generation, embeddings, classification and summarization with a free trial tier | 🔑 `apiKey` | ✅ | ✅ |
@@ -24,11 +23,9 @@
 | **[Dialogflow](https://cloud.google.com/dialogflow/docs/)** | Natural Language Processing | 🔑 `apiKey` | ✅ | ❔ |
 | **[DreamThreads](https://mydreamthreads.xyz/dream-interpretation-api)** | Parse dreams into structured entities, emotions, agency, threat, and outcomes | 🆓 none | ✅ | ✅ |
 | **[Eden AI](https://www.edenai.co/docs/v3/quickstart/first-llm-call)** | Unified API for 500+ LLMs and expert models for OCR, speech and translation | 🔑 `apiKey` | ✅ | ✅ |
-| **[EXUDE-API](http://uttesh.com/exude-api/)** | Used for the primary ways for filtering the stopping, stemming words from the text data | 🆓 none | ✅ | ✅ |
 | **[Fish Audio](https://docs.fish.audio/api-reference/introduction)** | Text-to-speech and voice cloning with REST and WebSocket endpoints; free tier | 🔑 `apiKey` | ✅ | ❔ |
 | **[fixRAgent](https://fixragent.com/docs)** | Triage a building maintenance photo: asset, urgency, trade to call and a line for the resident | 🔑 `apiKey` | ✅ | ✅ |
 | **[GEN](https://gen.pro/docs#ai-agents)** | Creative AI video engineer for ads, AI UGC and microdramas; free editor and social publishing | 🔑 `apiKey` | ✅ | ✅ |
-| **[GoldBean](https://goldbean-api.xyz/docs)** | OCR, Translation, NLP & ERNIE LLM via Baidu AI (free tier available) | 🔑 `apiKey` | ✅ | ❔ |
 | **[Google Gemini](https://ai.google.dev/gemini-api/docs)** | Multimodal generative AI for text, vision, and code generation | 🔑 `apiKey` | ✅ | ❔ |
 | **[Groq](https://console.groq.com/docs/quickstart)** | Fast AI inference API with free tier, supports Llama, Mixtral, Gemma models | 🔑 `apiKey` | ✅ | ✅ |
 | **[Hirak FaceAPI](https://faceapi.hirak.site/)** | Face detection, face recognition with age estimation/gender estimation, accurate, no quota limits | 🔑 `apiKey` | ✅ | ❔ |

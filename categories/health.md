@@ -2,7 +2,7 @@
 
 # Health
 
-54 entries, 37 need no key.
+52 entries, 35 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -22,7 +22,6 @@
 | **[COVID-19 Tracker Sri Lanka](https://www.hpb.health.gov.lk/en/api-documentation)** | Provides situation of the COVID-19 patients reported in Sri Lanka | 🆓 none | ✅ | ❔ |
 | **[Covid-19](https://covid19api.com/)** | Covid 19 spread, infection and recovery | 🆓 none | ✅ | ✅ |
 | **[Covid-19](https://github.com/M-Media-Group/Covid-19-API)** | Covid 19 cases, deaths and recovery per country | 🆓 none | ✅ | ✅ |
-| **[COVID-ID](https://data.covid19.go.id/public/api/prov.json)** | Indonesian government Covid data per province | 🆓 none | ✅ | ✅ |
 | **[Cure Cancer With AI](https://www.curecancerwithai.com/developers)** | Oncology research, clinical trials, FDA approvals, news, and MAMMAL predictions | 🔑 `apiKey` | ✅ | ❌ |
 | **[DailyMed](https://dailymed.nlm.nih.gov/dailymed/app-support-web-services.cfm)** | FDA drug labeling and package insert information | 🆓 none | ✅ | ❔ |
 | **[Dataflow Kit COVID-19](https://covid-19.dataflowkit.com)** | COVID-19 live statistics into sites per hour | 🆓 none | ✅ | ❔ |
@@ -54,7 +53,6 @@
 | **[openFDA](https://open.fda.gov)** | Public FDA data about drugs, devices and foods | 🔑 `apiKey` | ✅ | ❔ |
 | **[Orion Health](https://developer.orionhealth.io/)** | Medical platform which allows the development of applications for different healthcare scenarios | 🔑 `OAuth` | ✅ | ❔ |
 | **[Peptide Library](https://peptidelibrary.app/developers/docs)** | Peptide research profiles, cited studies and regulatory status; vendor prices with a free key | 🆓 none | ✅ | ✅ |
-| **[Quarantine](https://quarantine.country/coronavirus/api/)** | Coronavirus API with free COVID-19 live updates | 🆓 none | ✅ | ✅ |
 | **[RxNorm](https://lhncbc.nlm.nih.gov/RxNav/APIs/RxNormAPIs.html)** | Normalized drug names, RxCUIs and NDC codes | 🆓 none | ✅ | ✅ |
 | **[Stanza DSCSA Verifier](https://stanzaapi.com/tools/pharma-dscsa)** | Verify FDA DSCSA and EU FMD pharmaceutical serialization barcodes | 🔑 `apiKey` | ✅ | ❌ |
 | **[Stanza UDI Decoder](https://stanzaapi.com/tools/udi-decoder)** | Decode and validate FDA GUDID and EU MDR medical device UDI barcodes | 🔑 `apiKey` | ✅ | ❌ |

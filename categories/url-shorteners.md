@@ -2,7 +2,7 @@
 
 # URL Shorteners
 
-21 entries, 10 need no key.
+20 entries, 10 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -16,7 +16,6 @@
 | **[Free Url Shortener](https://ulvis.net/developer.html)** | Free URL Shortener offers a powerful API to interact with other sites | 🆓 none | ✅ | ❔ |
 | **[Git.io](https://github.blog/2011-11-10-git-io-github-url-shortener/)** | Git.io URL shortener | 🆓 none | ✅ | ❔ |
 | **[GoTiny](https://github.com/robvanbakel/gotiny-api)** | A lightweight URL shortener, focused on ease-of-use for the developer and end-user | 🆓 none | ✅ | ✅ |
-| **[Kutt](https://docs.kutt.it/)** | Free Modern URL Shortener | 🔑 `apiKey` | ✅ | ✅ |
 | **[Lix.li](https://lix.li/api)** | URL shortener with analytics, QR codes, UTM tags and custom domains | 🔑 `apiKey` | ✅ | ✅ |
 | **[Mgnet.me](http://mgnet.me/api.html)** | Torrent URL shorten API | 🆓 none | ✅ | ❌ |
 | **[owo](https://owo.vc/)** | A simple link obfuscator/shortener | 🆓 none | ✅ | ❔ |

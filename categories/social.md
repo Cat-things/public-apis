@@ -2,7 +2,7 @@
 
 # Social
 
-68 entries, 12 need no key.
+66 entries, 11 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -17,7 +17,6 @@
 | **[Discord](https://discord.com/developers/docs/intro)** | Make bots for Discord, integrate Discord onto an external platform | 🔑 `OAuth` | ✅ | ❔ |
 | **[disdex](https://disdex.io/api)** | Search public Discord servers by name, language, guild tag and size, with member history | 🆓 none | ✅ | ✅ |
 | **[Disqus](https://disqus.com/api/docs/auth/)** | Communicate with Disqus data | 🔑 `OAuth` | ✅ | ❔ |
-| **[Doge-Meme](https://api.doge-meme.lol/docs)** | Top meme posts from r/dogecoin which include 'Meme' flair | 🆓 none | ✅ | ✅ |
 | **[EGC Tracker](https://egctracker.com/docs)** | Winning posts, hooks and team playbooks from tech company founders and employees on X | 🆓 none | ✅ | ✅ |
 | **[Facebook](https://developers.facebook.com/)** | Facebook Login, Share on FB, Social Plugins, Analytics and more | 🔑 `OAuth` | ✅ | ❔ |
 | **[FastSocial Instagram Data](https://fastsocial.co/instagram-api/docs)** | Public Instagram data: profiles, posts, reels, stories, comments and a daily top-accounts ranking | 🔑 `apiKey` | ✅ | ✅ |
@@ -25,7 +24,6 @@
 | **[Fuck Off as a Service](https://www.foaas.com)** | Asks someone to fuck off | 🆓 none | ✅ | ❔ |
 | **[Full Contact](https://docs.fullcontact.com/)** | Get Social Media profiles and contact Information | 🔑 `OAuth` | ✅ | ❔ |
 | **[GetXAPI](https://www.getxapi.com/)** | Read Twitter / X data and post tweets, likes, retweets, follows, DMs via REST | 🔑 `apiKey` | ✅ | ❔ |
-| **[GramScraper](https://gramscraper.com)** | Instagram and TikTok data API with 91 endpoints for profiles, posts, stories, reels, and comments | 🔑 `apiKey` | ✅ | ✅ |
 | **[HackerNews](https://github.com/HackerNews/API)** | Social news for CS and entrepreneurship | 🆓 none | ✅ | ❔ |
 | **[Hashnode](https://hashnode.com)** | A blogging platform built for developers | 🆓 none | ✅ | ❔ |
 | **[InsightSocial](https://www.insightsocial.app/docs)** | Public profiles, posts, comments and followers from 25 social platforms, free tier | 🔑 `apiKey` | ✅ | ✅ |

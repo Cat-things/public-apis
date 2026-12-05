@@ -2,7 +2,7 @@
 
 # Test Data
 
-37 entries, 31 need no key.
+34 entries, 28 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -32,12 +32,9 @@
 | **[restful-api](https://restful-api.dev)** | Fake REST API for testing and prototyping with CRUD endpoints | 🆓 none | ✅ | ❌ |
 | **[RoboHash](https://robohash.org/)** | Generate random robot/alien avatars | 🆓 none | ✅ | ❔ |
 | **[Sampuli](https://sampuli.site/api)** | Format-true synthetic test data for 90 countries: IDs, IBANs, cards, addresses | 🆓 none | ✅ | ✅ |
-| **[Spanish random names](https://random-names-api.herokuapp.com/public)** | Generate spanish names (with gender) randomly | 🆓 none | ✅ | ❔ |
-| **[Spanish random words](https://palabras-aleatorias-public-api.herokuapp.com)** | Generate spanish words randomly | 🆓 none | ✅ | ❔ |
 | **[Supercrontab Mock Endpoints](https://supercrontab.com/mock)** | Mock endpoints in 8 formats, each returning any of 14 HTTP status codes | 🆓 none | ✅ | ✅ |
 | **[TestingAPIs](https://testingapis.com/docs/)** | Free fake REST API with products, posts, todos, any HTTP status code and request echo | 🆓 none | ✅ | ✅ |
 | **[This Person Does not Exist](https://thispersondoesnotexist.com)** | Generates real-life faces of people who do not exist | 🆓 none | ✅ | ❔ |
-| **[Toolcarton](https://testimonialapi.toolcarton.com/)** | Generate random testimonial data | 🆓 none | ✅ | ❔ |
 | **[TotalShiftLeft Sandbox](https://demo.totalshiftleft.ai/)** | Free multi-protocol sandbox: REST, GraphQL & SOAP with OAuth2/JWT auth and OpenAPI 3.0 spec | 🆓 none | ✅ | ✅ |
 | **[UUID Generator](https://www.uuidtools.com/docs)** | Generate UUIDs | 🆓 none | ✅ | ❌ |
 | **[Waldrand Avatar](https://avatar.waldrand.dev)** | Deterministic SVG/PNG/WebP avatars from any string, four styles | 🆓 none | ✅ | ✅ |

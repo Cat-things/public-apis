@@ -2,21 +2,19 @@
 
 # Security
 
-73 entries, 28 need no key.
+68 entries, 26 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
 | **[Agent Flight Recorder](https://flightrecorder.getingeniousai.com/openapi.json)** | Tamper-evident hash-chained audit logs for AI agent actions | 🔑 `apiKey` | ✅ | ❔ |
 | **[Agent Verifier](https://packet.guru/agents/reference)** | Self-check for AI agents: verifies Web Bot Auth signatures and shows how a request looks | 🆓 none | ✅ | ❌ |
 | **[Application Environment Verification](https://github.com/fingerprintjs/aev)** | Android library and API to verify the safety of user devices, detect rooted devices and other risks | 🔑 `apiKey` | ✅ | ✅ |
-| **[BinaryEdge](https://docs.binaryedge.io/api-v2.html)** | Provide access to BinaryEdge 40fy scanning platform | 🔑 `apiKey` | ✅ | ✅ |
 | **[BitWarden](https://bitwarden.com/help/api/)** | Best open-source password manager | 🔑 `OAuth` | ✅ | ❔ |
 | **[Botd](https://github.com/fingerprintjs/botd)** | Botd is a browser library for JavaScript bot detection | 🔑 `apiKey` | ✅ | ✅ |
 | **[BoundaryVault](https://boundaryvault.getingeniousai.com/openapi.json)** | Post-hoc agent log forensics & disclosure packets | 🔑 `apiKey` | ✅ | ❔ |
 | **[Bugcrowd](https://docs.bugcrowd.com/api/getting-started/)** | Bugcrowd API for interacting and tracking the reported issues programmatically | 🔑 `apiKey` | ✅ | ❔ |
 | **[Censys](https://search.censys.io/api)** | Search engine for Internet connected host and devices | 🔑 `apiKey` | ✅ | ❌ |
 | **[CISA Known Exploited Vulnerabilities](https://rapidapi.com/crisp-point-studio-crisp-point-studio-default/api/live-cisa-cybersecurity-vulnerabilities-kev)** | CISA KEV catalog of actively exploited CVEs as JSON, filterable by vendor, with CWE and due dates | 🔑 `apiKey` | ✅ | ❔ |
-| **[Classify](https://classify-web.herokuapp.com/#/api)** | Encrypting & decrypting text messages | 🆓 none | ✅ | ✅ |
 | **[Complete Criminal Checks](https://completecriminalchecks.com/Developers)** | Provides data of offenders from all U.S. States and Pureto Rico | 🔑 `apiKey` | ✅ | ✅ |
 | **[Compliance Assessment Tool](https://banks.complianceassessmenttool.com/docs)** | PCI DSS self-assessment for merchants: picks the SAQ type, returns filled SAQ + AoC PDFs | 🔑 `apiKey` | ✅ | ✅ |
 | **[CompliAPI](https://docs.compliapi.com)** | Screen crypto addresses, emails, websites, IDs and countries against OFAC, EU, UK sanctions lists | 🔑 `apiKey` | ✅ | ✅ |
@@ -34,7 +32,6 @@
 | **[FOFA](https://en.fofa.info/api)** | Search engine for Internet connected assets and devices | 🔑 `apiKey` | ✅ | ❔ |
 | **[FraudLabs Pro](https://www.fraudlabspro.com/developer/api/screen-order)** | Screen order information using AI to detect frauds | 🔑 `apiKey` | ✅ | ❔ |
 | **[FullHunt](https://api-docs.fullhunt.io/#introduction)** | Searchable attack surface database of the entire internet | 🔑 `apiKey` | ✅ | ❔ |
-| **[GitGuardian](https://api.gitguardian.com/doc)** | Scan files for secrets (API Keys, database credentials) | 🔑 `apiKey` | ✅ | ❌ |
 | **[GreyNoise](https://docs.greynoise.io/reference/getcommunityip)** | Query IPs in the GreyNoise dataset and retrieve a subset of the full IP context data | 🔑 `apiKey` | ✅ | ❔ |
 | **[HackerOne](https://api.hackerone.com/)** | The industry’s first hacker API that helps increase productivity towards creative bug bounty hunting | 🔑 `apiKey` | ✅ | ❔ |
 | **[Hashable](https://hashable.space/pages/api/)** | A REST API to access high level cryptographic functions and methods | 🆓 none | ✅ | ✅ |
@@ -70,12 +67,10 @@
 | **[SSL Domain Health Check](https://rapidapi.com/goktugbk/api/ssl-domain-health-check)** | SSL certificate validity, domain WHOIS status, and DNS record checks for any domain | 🔑 `apiKey` | ✅ | ❔ |
 | **[SSL Labs](https://github.com/ssllabs/ssllabs-scan/blob/master/ssllabs-api-docs-v3.md)** | Deep SSL/TLS server analysis with A+ to F grading | 🆓 none | ✅ | ❔ |
 | **[Tanod](https://tanod.dev/)** | Pay-per-call scans of smart contracts, addresses and MCP/skill packages; small free daily tier | 🆓 none | ✅ | ❌ |
-| **[Threat Jammer](https://threatjammer.com/docs/index)** | Risk scoring service from curated threat intelligence data | 🔑 `apiKey` | ✅ | ❔ |
 | **[ThreatCluster](https://threatcluster.io/api/public/v1/docs)** | Threat intelligence: incident clusters, validated IOCs, CVEs, ransomware leak-site victims | 🔑 `apiKey` | ✅ | ❌ |
 | **[TrustGate](https://trustgate.getingeniousai.com/openapi.json)** | MCP server trust monitoring: rug-pull & toxic-combination diffs | 🔑 `apiKey` | ✅ | ❔ |
 | **[UK Police](https://data.police.uk/docs/)** | UK Police data | 🆓 none | ✅ | ❔ |
 | **[URLhaus](https://urlhaus.abuse.ch/api/)** | Database of malicious URLs used for malware distribution | 🆓 none | ✅ | ❔ |
-| **[Virushee](https://api.virushee.com/)** | Virushee file/data scanning | 🆓 none | ✅ | ✅ |
 | **[VPNDetection](https://docs.vpndetection.io/api)** | Check whether an IPv4 or IPv6 address belongs to VPN infrastructure, no key needed | 🆓 none | ✅ | ✅ |
 | **[VulDB](https://vuldb.com/?doc.api)** | VulDB API allows to initiate queries for one or more items along with transactional bots | 🔑 `apiKey` | ✅ | ❔ |
 | **[Website Security Scanner](https://rapidapi.com/Hitler-HlDevZDwP/api/website-security-scanner-api)** | Passive website security audit: TLS, security headers, exposed files and a 0-100 score | 🔑 `apiKey` | ✅ | ❔ |

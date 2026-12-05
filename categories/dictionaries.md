@@ -2,7 +2,7 @@
 
 # Dictionaries
 
-17 entries, 8 need no key.
+16 entries, 7 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -11,7 +11,6 @@
 | **[Collins](https://api.collinsdictionary.com/api/v1/documentation/html/)** | Bilingual Dictionary and Thesaurus Data | 🔑 `apiKey` | ✅ | ❔ |
 | **[Free Dictionary](https://dictionaryapi.dev/)** | Definitions, phonetics, pronunciations, parts of speech, examples, synonyms | 🆓 none | ✅ | ❔ |
 | **[High Valyrian Translators](https://github.com/HVTranslators/high-valyrian-api)** | High Valyrian dictionary (400 words with IPA) and Dothraki phrases as free open JSON datasets | 🆓 none | ✅ | ✅ |
-| **[Indonesia Dictionary](https://new-kbbi-api.herokuapp.com/)** | Indonesia dictionary many words | 🆓 none | ✅ | ❔ |
 | **[Lingua Robot](https://www.linguarobot.io)** | Word definitions, pronunciations, synonyms, antonyms and others | 🔑 `apiKey` | ✅ | ✅ |
 | **[Merriam-Webster](https://dictionaryapi.com/)** | Dictionary and Thesaurus Data | 🔑 `apiKey` | ✅ | ❔ |
 | **[Oxford](https://developer.oxforddictionaries.com/)** | Dictionary Data | 🔑 `apiKey` | ✅ | ❌ |

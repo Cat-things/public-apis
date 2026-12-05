@@ -2,7 +2,7 @@
 
 # Entertainment
 
-21 entries, 18 need no key.
+20 entries, 17 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -11,7 +11,6 @@
 | **[chucknorris.io](https://api.chucknorris.io)** | JSON API for hand curated Chuck Norris jokes | 🆓 none | ✅ | ❔ |
 | **[Corporate Buzz Words](https://github.com/sameerkumar18/corporate-bs-generator-api)** | REST API for Corporate Buzz Words | 🆓 none | ✅ | ✅ |
 | **[CosmyDay Astrology](https://cosmyday.com/api-docs)** | Natal charts and sky events computed from Swiss Ephemeris | 🆓 none | ✅ | ✅ |
-| **[Excuser](https://excuser.herokuapp.com/)** | Get random excuses for various situations | 🆓 none | ✅ | ❔ |
 | **[Fun Fact](https://api.aakhilv.me)** | A simple HTTPS api that can randomly select and return a fact from the FFA database | 🆓 none | ✅ | ✅ |
 | **[Green Screen Memes](https://api.greenscreenmemes.app/docs)** | Search 2,000+ green screen meme video clips, most with sound, new clips daily | 🔑 `apiKey` | ✅ | ❌ |
 | **[Imgflip](https://imgflip.com/api)** | Gets an array of popular memes | 🆓 none | ✅ | ❔ |

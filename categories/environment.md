@@ -2,7 +2,7 @@
 
 # Environment
 
-36 entries, 21 need no key.
+35 entries, 21 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -11,7 +11,6 @@
 | **[Calendrier Tempo](https://www.calendrier-tempo.fr/api-tempo)** | French EDF Tempo tariff: today's and tomorrow's colour, kWh prices and 15-day colour forecasts | 🆓 none | ✅ | ✅ |
 | **[Carbon Interface](https://docs.carboninterface.com/)** | API to calculate carbon (C02) emissions estimates for common C02 emitting activities | 🔑 `apiKey` | ✅ | ✅ |
 | **[Climatiq](https://docs.climatiq.io)** | Calculate the environmental footprint created by a broad range of emission-generating activities | 🔑 `apiKey` | ✅ | ✅ |
-| **[Cloverly](https://www.cloverly.com/carbon-offset-documentation)** | API calculates the impact of common carbon-intensive activities in real time | 🔑 `apiKey` | ✅ | ❔ |
 | **[CO2 Offset](https://co2offset.io/api.html)** | API calculates and validates the carbon footprint | 🆓 none | ✅ | ❔ |
 | **[Danish data service Energi](https://www.energidataservice.dk/)** | Open energy data from Energinet to society | 🆓 none | ✅ | ❔ |
 | **[EIA Open Data](https://www.eia.gov/opendata/)** | US energy statistics: electricity, petroleum, gas | 🔑 `apiKey` | ✅ | ❔ |

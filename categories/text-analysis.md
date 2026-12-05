@@ -2,12 +2,11 @@
 
 # Text Analysis
 
-20 entries, 1 need no key.
+18 entries, 1 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
 | **[apilayer languagelayer](https://languagelayer.com/)** | Language Detection JSON API supporting 173 languages | 🔑 `OAuth` | ✅ | ❔ |
-| **[Aylien Text Analysis](https://docs.aylien.com/textapi/#getting-started)** | A collection of information retrieval and natural language APIs | 🔑 `apiKey` | ✅ | ❔ |
 | **[Cloudmersive Natural Language Processing](https://www.cloudmersive.com/nlp-api)** | Natural language processing and text analysis | 🔑 `apiKey` | ✅ | ✅ |
 | **[Code Detection](https://codedetectionapi.runtime.dev)** | Detect, label, format and enrich the code in your app or in your data pipeline | 🔑 `OAuth` | ✅ | ❔ |
 | **[Detect Language](https://detectlanguage.com/)** | Detects text language | 🔑 `apiKey` | ✅ | ❔ |
@@ -17,7 +16,6 @@
 | **[Google Cloud Natural](https://cloud.google.com/natural-language/docs/)** | Natural language understanding technology, including sentiment, entity and syntax analysis | 🔑 `apiKey` | ✅ | ❔ |
 | **[Hirak OCR](https://ocr.hirak.site/)** | Image to text -text recognition- from image more than 100 language, accurate, unlimited requests | 🔑 `apiKey` | ✅ | ❔ |
 | **[Hirak Translation](https://translate.hirak.site/)** | Translate between 21 of most used languages, accurate, unlimited requests | 🔑 `apiKey` | ✅ | ❔ |
-| **[Kiprio Translate](https://kiprio.com/v1/translate)** | Free text translation with language detection, supports 50+ languages | 🔑 `apiKey` | ✅ | ✅ |
 | **[Langbly](https://langbly.com/docs)** | Context-aware text translation and language detection for 100+ languages | 🔑 `apiKey` | ✅ | ✅ |
 | **[Lecto Translation](https://rapidapi.com/lecto-lecto-default/api/lecto-translation/)** | Translation API with free tier and reasonable prices | 🔑 `apiKey` | ✅ | ✅ |
 | **[LibreTranslate](https://libretranslate.com/docs)** | Translation tool with 17 available languages | 🆓 none | ✅ | ❔ |

@@ -2,14 +2,13 @@
 
 # Currency Exchange
 
-36 entries, 20 need no key.
+34 entries, 18 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
 | **[1Forge](https://1forge.com/forex-data-api/api-documentation)** | Forex currency market data | 🔑 `apiKey` | ✅ | ❔ |
 | **[AllRatesToday](https://allratestoday.com/central-bank-rates-api/)** | Official exchange rates published by 121 central banks and tax authorities, keyless latest table | 🆓 none | ✅ | ✅ |
 | **[Amdoren](https://www.amdoren.com/currency-api/)** | Free currency API with over 150 currencies | 🔑 `apiKey` | ✅ | ❔ |
-| **[api-mint](https://api-mint.hoiwan.workers.dev)** | Free utility APIs: timezone, forex rates, crypto prices, page metadata | 🆓 none | ✅ | ✅ |
 | **[Bank of Russia](https://www.cbr.ru/development/SXML/)** | Exchange rates and currency conversion | 🆓 none | ✅ | ❔ |
 | **[Central Bank of Uzbekistan](https://cbu.uz/uz/arkhiv-kursov-valyut/)** | Official exchange rates and currency conversion | 🆓 none | ✅ | ❔ |
 | **[CROZAX](https://crozax.com/press#api)** | Pakistan gold, silver, USD/PKR, open-market currency and petrol rates in PKR | 🆓 none | ✅ | ✅ |
@@ -39,7 +38,6 @@
 | **[Quotelinks Exchange Rates](https://www.quotelinks.com/api/exchange-rates/)** | ECB daily euro reference rates for 30 currencies since 1999, with conversion; Frankfurter v1 format | 🆓 none | ✅ | ✅ |
 | **[Rate-API](https://rate-api.com/docs/api)** | Hourly exchange rates for 160+ currencies in JSON, XML or CSV with free plan 2,500 requests/month | 🔑 `apiKey` | ✅ | ✅ |
 | **[TaxID](https://www.taxid.dev/docs)** | EU VAT number validation with company name and address lookup across all 27 member states | 🔑 `apiKey` | ✅ | ❔ |
-| **[VATComply.com](https://www.vatcomply.com/documentation)** | Exchange rates, geolocation and VAT number validation | 🆓 none | ✅ | ✅ |
 | **[VeriApi](https://veriapi.pro/dokumantasyon)** | Turkish exchange rates, gold prices, prayer times, earthquakes and holidays | 🔑 `apiKey` | ✅ | ✅ |
 | **[XRates](https://xratesapi.com/docs)** | Latest and historical exchange rates aggregated from ECB, CBR and open data feeds, 300+ currencies | 🔑 `apiKey` | ✅ | ✅ |
 

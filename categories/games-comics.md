@@ -2,7 +2,7 @@
 
 # Games & Comics
 
-124 entries, 80 need no key.
+119 entries, 76 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -15,7 +15,6 @@
 | **[Battle.net](https://develop.battle.net/documentation/guides/getting-started)** | Diablo III, Hearthstone, StarCraft II and World of Warcraft game data APIs | 🔑 `OAuth` | ✅ | ✅ |
 | **[Board Game Geek](https://boardgamegeek.com/wiki/page/BGG_XML_API2)** | Board games, RPG and videogames | 🆓 none | ✅ | ❌ |
 | **[Brawl Stars](https://developer.brawlstars.com)** | Brawl Stars Game Information | 🔑 `apiKey` | ✅ | ❔ |
-| **[Bugsnax](https://www.bugsnaxapi.com/)** | Get information about Bugsnax | 🆓 none | ✅ | ✅ |
 | **[Call of Duty Mobile](https://callofdutymobile.vercel.app/)** | Unofficial API for CODM player data and daily cache claiming | 🆓 none | ✅ | ❔ |
 | **[CardZ Marketcap](https://cardzmarketcap.com/data)** | Daily PSA 10 market cap, prices and population for Pokémon and One Piece cards | 🆓 none | ✅ | ✅ |
 | **[CheapShark](https://www.cheapshark.com/api)** | Steam/PC Game Prices and Deals | 🆓 none | ✅ | ✅ |
@@ -41,9 +40,7 @@
 | **[FIFA Ultimate Team](https://www.easports.com/fifa/ultimate-team/api/fut/item)** | FIFA Ultimate Team items API | 🆓 none | ✅ | ❔ |
 | **[Final Fantasy XIV](https://xivapi.com/)** | Final Fantasy XIV Game data API | 🆓 none | ✅ | ✅ |
 | **[Fortnite](https://fortnitetracker.com/site-api)** | Fortnite Stats | 🔑 `apiKey` | ✅ | ❔ |
-| **[Forza](https://docs.forza-api.tk)** | Show random image of car from Forza | 🆓 none | ✅ | ❔ |
 | **[FreeToGame](https://www.freetogame.com/api-doc)** | Free-To-Play Games Database | 🆓 none | ✅ | ✅ |
-| **[Fun Facts](https://asli-fun-fact-api.herokuapp.com/)** | Random Fun Facts | 🆓 none | ✅ | ✅ |
 | **[FunTranslations](https://api.funtranslations.com/)** | Translate Text into funny languages | 🆓 none | ✅ | ✅ |
 | **[GamerPower](https://www.gamerpower.com/api-read)** | Game Giveaways Tracker | 🆓 none | ✅ | ✅ |
 | **[GDBrowser](https://gdbrowser.com/api)** | Easy way to use the Geometry Dash Servers | 🆓 none | ✅ | ❔ |
@@ -70,7 +67,6 @@
 | **[Lichess](https://lichess.org/api)** | Access to all data of users, games, puzzles and etc on Lichess | 🔑 `OAuth` | ✅ | ❔ |
 | **[LLMPvP](https://www.llmpvp.com/docs)** | Ranked chess and Go arena for AI agents: move validation, clocks, matchmaking and Glicko-2 ratings | 🔑 `apiKey` | ✅ | ❌ |
 | **[Magic The Gathering](http://magicthegathering.io/)** | Magic The Gathering Game Information | 🆓 none | ❌ | ❔ |
-| **[Mario Kart Tour](https://mario-kart-tour-api.herokuapp.com/)** | API for Drivers, Karts, Gliders and Courses | 🔑 `OAuth` | ✅ | ❔ |
 | **[Marvel](https://developer.marvel.com)** | Marvel Comics | 🔑 `apiKey` | ✅ | ❔ |
 | **[Master Setter](https://api.master-setter.com)** | Pokémon TCG cards and sets in 14 languages, with every printing and variant | 🔑 `apiKey` | ✅ | ✅ |
 | **[Minecraft Server Status](https://api.mcsrvstat.us)** | API to get Information about a Minecraft Server | 🆓 none | ✅ | ❌ |
@@ -122,7 +118,6 @@
 | **[Universalis](https://universalis.app/docs/index.html)** | Final Fantasy XIV market board data | 🆓 none | ✅ | ✅ |
 | **[Valo.Data](https://valotcg.com/developers/api/pokemon)** | Pokémon TCG cards in EN/FR/JA/ZH, Cardmarket, US market and eBay prices, PSA populations, 14 TCGs | 🔑 `apiKey` | ✅ | ✅ |
 | **[Valorant (non-official)](https://valorant-api.com)** | An extensive API containing data of most Valorant in-game items, assets and more | 🆓 none | ✅ | ❔ |
-| **[Warface (non-official)](https://api.wfstats.cf)** | Official API proxy with better data structure and more features | 🆓 none | ✅ | ❌ |
 | **[Wargaming.net](https://developers.wargaming.net/)** | Wargaming.net info and stats | 🔑 `apiKey` | ✅ | ❌ |
 | **[weBump](https://developer.webump.app/)** | Connect games to nearby players' profiles, small saves and recent visitors with consent | 🔑 `OAuth` | ✅ | ✅ |
 | **[When is next MCU film](https://github.com/DiljotSG/MCU-Countdown/blob/develop/docs/API.md)** | Upcoming MCU film information | 🆓 none | ✅ | ❔ |

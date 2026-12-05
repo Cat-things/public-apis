@@ -2,7 +2,7 @@
 
 # News
 
-26 entries, 7 need no key.
+25 entries, 6 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -14,7 +14,6 @@
 | **[Feedbin](https://github.com/feedbin/feedbin-api)** | RSS reader | 🔑 `OAuth` | ✅ | ❔ |
 | **[Florida Man](https://github.com/juliayxhuang/florida-man-api#readme)** | Static JSON dataset of 10,000+ Florida Man headlines by date | 🆓 none | ✅ | ✅ |
 | **[GNews](https://gnews.io/)** | Search for news from various sources | 🔑 `apiKey` | ✅ | ✅ |
-| **[Graphs for Coronavirus](https://corona.dnsforfamily.com/api.txt)** | Each Country separately and Worldwide Graphs for Coronavirus. Daily updates | 🆓 none | ✅ | ✅ |
 | **[Inshorts News](https://github.com/cyberboysumanjay/Inshorts-News-API)** | Provides news from inshorts | 🆓 none | ✅ | ❔ |
 | **[MarketAux](https://www.marketaux.com/)** | Live stock market news with tagged tickers + sentiment and stats JSON API | 🔑 `apiKey` | ✅ | ✅ |
 | **[Mediastack](https://mediastack.com?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers)** | Free, Simple REST API for Live News & Blog Articles | 🔑 `apiKey` | ✅ | ❔ |

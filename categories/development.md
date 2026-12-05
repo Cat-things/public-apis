@@ -2,7 +2,7 @@
 
 # Development
 
-262 entries, 135 need no key.
+254 entries, 132 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -26,7 +26,6 @@
 | **[AppGoat](https://docs.appgoat.ai)** | App Store and Google Play apps, reviews, keywords, rankings, top charts and competitors | 🔑 `apiKey` | ✅ | ✅ |
 | **[Aquanode](https://docs.aquanode.io/docs/api/marketplace)** | Live GPU rental prices and availability across nine cloud providers | 🆓 none | ✅ | ❌ |
 | **[Azure DevOps](https://docs.microsoft.com/en-us/rest/api/azure/devops)** | The Azure DevOps basic components of a REST API request/response pair | 🔑 `apiKey` | ✅ | ❔ |
-| **[Base](https://www.base-api.io/)** | Building quick backends | 🔑 `apiKey` | ✅ | ✅ |
 | **[Beeceptor](https://beeceptor.com/)** | Build a mock Rest API endpoint in seconds | 🆓 none | ✅ | ✅ |
 | **[Bitbucket](https://developer.atlassian.com/bitbucket/api/2/reference/)** | Bitbucket API | 🔑 `OAuth` | ✅ | ❔ |
 | **[Blague.xyz](https://blague.xyz/)** | La plus grande API de Blagues FR/The biggest FR jokes API | 🔑 `apiKey` | ✅ | ✅ |
@@ -38,7 +37,6 @@
 | **[BrewPage](https://brewpage.app)** | Free hosting for HTML, JSON, key-value, files, multi-file sites with short URLs and TTL retention | 🆓 none | ✅ | ❌ |
 | **[Browshot](https://browshot.com/api/documentation)** | Easily make screenshots of web pages in any screen size, as any device | 🔑 `apiKey` | ✅ | ✅ |
 | **[CDNJS](https://api.cdnjs.com/libraries/jquery)** | Library info on CDNJS | 🆓 none | ✅ | ❔ |
-| **[Changelogs.md](https://changelogs.md)** | Structured changelog metadata from open source projects | 🆓 none | ✅ | ❔ |
 | **[ChartBytes](https://chartbytes.meridian-digital.pro)** | Chart image API: turn a URL into a PNG or SVG chart (bar, line, area, scatter, pie, donut, stacked) | 🆓 none | ✅ | ✅ |
 | **[Ciprand](https://github.com/polarspetroll/ciprand)** | Secure random string generator | 🆓 none | ✅ | ❌ |
 | **[CitedBy](https://citedby.eu/ai-access-api)** | Which AI crawlers can read a site: robots.txt and server answer for each | 🆓 none | ✅ | ✅ |
@@ -84,7 +82,6 @@
 | **[GitHub](https://docs.github.com/en/free-pro-team@latest/rest)** | Make use of GitHub repositories, code and user info programmatically | 🔑 `OAuth` | ✅ | ✅ |
 | **[GithubTrends](https://githubtrends.app/api/)** | GitHub Trending repositories with star history and open-source alternatives to paid tools | 🆓 none | ✅ | ✅ |
 | **[Gitlab](https://docs.gitlab.com/ee/api/)** | Automate GitLab interaction programmatically | 🔑 `OAuth` | ✅ | ❔ |
-| **[Gitter](https://developer.gitter.im/docs/welcome)** | Chat for Developers | 🔑 `OAuth` | ✅ | ❔ |
 | **[Glitterly](https://developers.glitterly.app)** | Image generation API | 🔑 `apiKey` | ✅ | ✅ |
 | **[Go Module Proxy](https://go.dev/ref/mod#goproxy-protocol)** | Go module versions and source metadata | 🆓 none | ✅ | ❔ |
 | **[Google Docs](https://developers.google.com/docs/api/reference/rest)** | API to read, write, and format Google Docs documents | 🔑 `OAuth` | ✅ | ❔ |
@@ -138,7 +135,6 @@
 | **[Litport Free Proxy](https://litport.net/docs/free-proxy-api)** | Live-tested HTTP, SOCKS4, and SOCKS5 proxies with latency, uptime, and geolocation | 🆓 none | ✅ | ❌ |
 | **[LiveOrDown](https://liveordown.com/developers)** | Live up/down status of 240+ online services, checked every minute from 3 regions | 🆓 none | ✅ | ✅ |
 | **[Logs.to](https://logs.to/)** | Generate logs | 🔑 `apiKey` | ✅ | ❔ |
-| **[Lua Decompiler](https://lua-decompiler.ferib.dev/)** | Online Lua 5.1 Decompiler | 🆓 none | ✅ | ✅ |
 | **[MAC address vendor lookup](https://macaddress.io/api)** | Retrieve vendor details and other information regarding a given MAC address or an OUI | 🔑 `apiKey` | ✅ | ✅ |
 | **[macadress](https://macadress.com/mac-address-api)** | MAC address and OUI vendor lookup synced from IEEE, with randomized-MAC detection | 🆓 none | ✅ | ✅ |
 | **[MacVendorCheck](https://macvendorcheck.com/mac-address-lookup-api)** | MAC address and OUI vendor lookup from the IEEE MA-L, MA-M and MA-S registries | 🆓 none | ✅ | ✅ |
@@ -175,9 +171,7 @@
 | **[Proxifly](https://proxifly.dev)** | Rotating proxy API that returns tested HTTP, SOCKS4 and SOCKS5 proxies, filterable by country | 🆓 none | ✅ | ✅ |
 | **[ProxyCrawl](https://proxycrawl.com)** | Scraping and crawling anticaptcha service | 🔑 `apiKey` | ✅ | ❔ |
 | **[ProxyForge](https://proxyforge.dev)** | Free auto-updating list of live-tested proxies (HTTP/HTTPS/SOCKS4/SOCKS5), refreshed every 6 h | 🆓 none | ✅ | ✅ |
-| **[ProxyKingdom](https://proxykingdom.com)** | Rotating Proxy API that produces a working proxy on every request | 🔑 `apiKey` | ✅ | ✅ |
 | **[Pusher Beams](https://pusher.com/beams)** | Push notifications for Android & iOS | 🔑 `apiKey` | ✅ | ❔ |
-| **[QR & Barcode](https://solsigs.com/qrapi/)** | QR codes and barcodes (Code 128, EAN-13, Data Matrix, PDF417 + more). SVG or PNG output | 🆓 none | ✅ | ✅ |
 | **[QR Code by LifeStep](https://qr.lifestep.io)** | Generate QR codes as PNG or SVG with size, border and color options | 🆓 none | ✅ | ✅ |
 | **[QR Code Crafter](https://qrcodecrafter.com/qr-code-api)** | Generate static QR codes in SVG, PNG, JPG, WebP, PDF, or EPS | 🆓 none | ✅ | ✅ |
 | **[QR code](http://goqr.me/api/)** | Generate and decode / read QR code graphics | 🆓 none | ✅ | ❔ |
@@ -190,7 +184,6 @@
 | **[QRX](https://qrx.codes/developers)** | Artistic, branded QR codes from a text prompt and a link, checked to scan | 🔑 `apiKey` | ✅ | ❌ |
 | **[QuickChart](https://quickchart.io/)** | Generate chart and graph images | 🆓 none | ✅ | ✅ |
 | **[Quotable](https://github.com/lukePeavey/quotable)** | Random quotes with authors and tags | 🆓 none | ✅ | ✅ |
-| **[Random Stuff](https://api-docs.pgamerx.com/)** | Can be used to get AI Response, jokes, memes, and much more at lightning-fast speed | 🔑 `apiKey` | ✅ | ✅ |
 | **[RealUptime](https://realuptime.io/docs/api)** | Manage uptime monitors, heartbeat checks, incidents and status pages with an API key | 🔑 `apiKey` | ✅ | ❌ |
 | **[Rejax](https://rejax.io/)** | Reverse AJAX service to notify clients | 🔑 `apiKey` | ✅ | ❌ |
 | **[Rendlet](https://rendlet.com/docs.md)** | HTML or JSON templates (invoice, itinerary) to PDF; free tier 100 docs/month | 🔑 `apiKey` | ✅ | ✅ |
@@ -233,7 +226,6 @@
 | **[StackExchange](https://api.stackexchange.com/)** | Q&A forum for developers | 🔑 `OAuth` | ✅ | ❔ |
 | **[Statically](https://statically.io/)** | A free CDN for developers | 🆓 none | ✅ | ✅ |
 | **[Stophy](https://docs.stophy.dev)** | One API to search the web, read what people say, and look up products, places, jobs and homes | 🔑 `apiKey` | ✅ | ❌ |
-| **[Supportivekoala](https://developers.supportivekoala.com/)** | Autogenerate images with template | 🔑 `apiKey` | ✅ | ✅ |
 | **[SuprSend](https://docs.suprsend.com/reference/overview)** | Multi-channel notifications: workflows, templates and preferences for email, SMS, push and in-app | 🔑 `apiKey` | ✅ | ✅ |
 | **[Suprsonic](https://suprsonic.ai)** | Unified agent API: search, scrape, enrich, image gen, TTS, STT, messaging. One key, 20+ capabilities | 🔑 `apiKey` | ✅ | ✅ |
 | **[Talordata](https://docs.talordata.com/)** | SERP data from major search engines with a free trial | 🔑 `apiKey` | ✅ | ❔ |

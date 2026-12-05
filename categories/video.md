@@ -2,7 +2,7 @@
 
 # Video
 
-66 entries, 33 need no key.
+59 entries, 27 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -10,10 +10,7 @@
 | **[Arcmira](https://arcmira.com/docs)** | YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers | 🔑 `apiKey` | ✅ | ✅ |
 | **[Bob's Burgers](https://bobs-burgers-api-ui.herokuapp.com)** | Bob's Burgers API | 🆓 none | ✅ | ✅ |
 | **[Breaking Bad Quotes](https://github.com/shevabam/breaking-bad-quotes)** | Some Breaking Bad quotes | 🆓 none | ✅ | ❔ |
-| **[Breaking Bad](https://breakingbadapi.com/documentation)** | Breaking Bad API | 🆓 none | ✅ | ❔ |
 | **[BulkTranscripts](https://bulktranscripts.co/docs)** | YouTube transcripts for a video, a whole channel or a playlist, plus YouTube search | 🔑 `apiKey` | ✅ | ✅ |
-| **[Catalogopolis](https://api.catalogopolis.xyz/docs/)** | Doctor Who API | 🆓 none | ✅ | ❔ |
-| **[Catch The Show](https://catchtheshow.herokuapp.com/api/documentation)** | REST API for next-episode.net | 🆓 none | ✅ | ❔ |
 | **[Czech Television](http://www.ceskatelevize.cz/xml/tv-program/)** | TV programme of Czech TV | 🆓 none | ❌ | ❔ |
 | **[Dailymotion](https://developer.dailymotion.com/)** | Dailymotion Developer API | 🔑 `OAuth` | ✅ | ❔ |
 | **[Dune](https://github.com/ywalia01/dune-api)** | A simple API which provides you with book, character, movie and quotes JSON data | 🆓 none | ✅ | ✅ |
@@ -22,7 +19,6 @@
 | **[Galaxy Movies](https://galaxymovies.app/api/streaming-changes?provider=netflix)** | Daily arrivals and departures per US streaming service | 🆓 none | ✅ | ✅ |
 | **[Game of Thrones Quotes](https://gameofthronesquotes.xyz/)** | Some Game of Thrones quotes | 🆓 none | ✅ | ❔ |
 | **[GenMagic](https://genmagic.co/developers)** | One key for 90+ image and video models (Veo, Kling, Seedance, FLUX) plus speech, OpenAI-compatible | 🔑 `apiKey` | ✅ | ✅ |
-| **[Harry Potter Charactes](https://hp-api.herokuapp.com/)** | Harry Potter Characters Data with with imagery | 🆓 none | ✅ | ❔ |
 | **[Hyperserve](https://hyperserve.io/)** | Video backend API: upload any format, transcode to MP4, deliver via CDN | 🔑 `apiKey` | ✅ | ✅ |
 | **[IMDb-API](https://imdb-api.com/)** | API for receiving movie, serial and cast information | 🔑 `apiKey` | ✅ | ❔ |
 | **[IMDbOT](https://github.com/SpEcHiDe/IMDbOT)** | Unofficial IMDb Movie / Series Information | 🆓 none | ✅ | ✅ |
@@ -31,11 +27,9 @@
 | **[KPainter](https://api.kpainter.ai/openapi/v1/docs)** | Create video, image, and interactive app outputs from prompts or source files | 🔑 `apiKey` | ✅ | ✅ |
 | **[Lucifer Quotes](https://github.com/shadowoff09/lucifer-quotes)** | Returns Lucifer quotes | 🆓 none | ✅ | ❔ |
 | **[MCU Countdown](https://github.com/DiljotSG/MCU-Countdown)** | A Countdown to the next MCU Film | 🆓 none | ✅ | ✅ |
-| **[Motivational Quotes](https://nodejs-quoteapp.herokuapp.com/)** | Random Motivational Quotes | 🆓 none | ✅ | ❔ |
 | **[Movie Quote](https://github.com/F4R4N/movie-quote/)** | Random Movie and Series Quotes | 🆓 none | ✅ | ✅ |
 | **[Open Movie Database](http://www.omdbapi.com/)** | Movie information | 🔑 `apiKey` | ✅ | ❔ |
 | **[OpenSubtitles](https://www.opensubtitles.com/)** | Search and download subtitles for movies and TV shows | 🔑 `apiKey` | ✅ | ✅ |
-| **[Owen Wilson Wow](https://owen-wilson-wow-api.herokuapp.com)** | API for actor Owen Wilson's "wow" exclamations in movies | 🆓 none | ✅ | ✅ |
 | **[RankFabrik Captions](https://rankfabrik.com/produits/transcription)** | Extract transcripts and captions from YouTube videos | 🔑 `apiKey` | ✅ | ❔ |
 | **[Rendobar](https://rendobar.com)** | Hosted media processing over REST: transcode, caption, watermark video | 🔑 `apiKey` | ✅ | ❌ |
 | **[Ron Swanson Quotes](https://github.com/jamesseanwright/ron-swanson-quotes#ron-swanson-quotes-api)** | Television | 🆓 none | ✅ | ❔ |
@@ -55,7 +49,6 @@
 | **[The Vampire Diaries](https://vampire-diaries-api.netlify.app/)** | TV Show Data | 🔑 `apiKey` | ✅ | ✅ |
 | **[ThronesApi](https://thronesapi.com/)** | Game Of Thrones Characters Data with imagery | 🆓 none | ✅ | ❔ |
 | **[TMDb](https://www.themoviedb.org/documentation/api)** | Community-based movie data | 🔑 `apiKey` | ✅ | ❔ |
-| **[TrailerAddict](https://www.traileraddict.com/trailerapi)** | Easily embed trailers from TrailerAddict | 🔑 `apiKey` | ❌ | ❔ |
 | **[Trakt](https://trakt.docs.apiary.io/)** | Movie and TV Data | 🔑 `apiKey` | ✅ | ✅ |
 | **[Transcript Dock](https://www.transcriptdock.com/docs)** | Transcripts of YouTube, TikTok and Instagram videos, with timing and SRT or VTT exports | 🔑 `apiKey` | ✅ | ❌ |
 | **[TranscriptYT](https://transcript-yt.com/docs)** | YouTube transcripts as JSON, text, SRT or VTT in 150+ languages, with AI fallback | 🔑 `apiKey` | ✅ | ✅ |

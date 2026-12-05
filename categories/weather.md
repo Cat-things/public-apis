@@ -2,7 +2,7 @@
 
 # Weather
 
-48 entries, 22 need no key.
+47 entries, 21 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -28,7 +28,6 @@
 | **[Météo-France](https://portail-api.meteofrance.fr/)** | French weather forecasts and alerts | 🔑 `apiKey` | ✅ | ❔ |
 | **[NASA POWER](https://power.larc.nasa.gov/docs/)** | Global solar and weather data for energy and agriculture | 🆓 none | ✅ | ✅ |
 | **[NOAA CO-OPS](https://api.tidesandcurrents.noaa.gov/api/prod/)** | US coastal tides, water levels, currents and meteorological observations | 🆓 none | ✅ | ❔ |
-| **[ODWeather](http://api.oceandrivers.com/static/docs.html)** | Weather and weather webcams | 🆓 none | ❌ | ❔ |
 | **[Oikolab](https://docs.oikolab.com)** | 70+ years of global, hourly historical and forecast weather data from NOAA and ECMWF | 🔑 `apiKey` | ✅ | ✅ |
 | **[Open-Meteo Ensemble](https://open-meteo.com/en/docs/ensemble-api)** | Weather ensemble forecasts from multiple models | 🆓 none | ✅ | ✅ |
 | **[Open-Meteo](https://open-meteo.com/)** | Global weather forecast API for non-commercial use | 🆓 none | ✅ | ✅ |

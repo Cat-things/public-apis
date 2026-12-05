@@ -2,7 +2,7 @@
 
 # Open Data
 
-104 entries, 75 need no key.
+101 entries, 73 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -88,7 +88,6 @@
 | **[StackRates](https://stackrates.ai/ask/)** | VPS and cloud server prices from 46 providers, read daily from their own pricing pages and APIs | 🆓 none | ✅ | ✅ |
 | **[Statistics of the World](https://statisticsoftheworld.com/api-docs)** | Economic data for 218 countries — GDP, population, inflation, and 440+ indicators from IMF and World Bank | 🆓 none | ✅ | ✅ |
 | **[StatOrigin](https://statorigin.org/docs/api)** | Industry statistics, each traced to its primary source with a verbatim quote, CC BY 4.0 | 🆓 none | ✅ | ✅ |
-| **[Teleport](https://developers.teleport.org/)** | Quality of Life Data | 🆓 none | ✅ | ❔ |
 | **[TerraScoutX](https://terrascoutx.com/developers/)** | US property records by address: parcel, owner, appraised value, tax, flood zone and nearby schools | 🔑 `apiKey` | ✅ | ✅ |
 | **[The Deploy Log](https://github.com/dotcomjack/the-deploy-log)** | 1,000+ AI deployments, each linked to the publisher's own page, JSON and CSV, CC BY 4.0 | 🆓 none | ✅ | ✅ |
 | **[Tickerz](https://tickerz.com/docs)** | Daily indexes of real-world activity from public data, each reading timestamped in Bitcoin | 🆓 none | ✅ | ✅ |
@@ -105,10 +104,8 @@
 | **[Voidly](https://voidly.ai/api-docs)** | Internet censorship measurements, incidents, and ISP-level blocking data across 126 countries | 🆓 none | ✅ | ❌ |
 | **[Vuntum](https://vuntum.com/en/api-mcp)** | Sourced, dated facts on consumer robots and physical AI, licensed CC BY-NC 4.0 | 🆓 none | ✅ | ✅ |
 | **[w14n](https://api.w14n.dev/v1)** | Brazilian company profiles by CNPJ, CNAE establishment counts and municipality coordinates | 🆓 none | ✅ | ✅ |
-| **[Warnely](https://warnely.com/developers)** | Composite travel-safety scores for 180 countries (FCDO + US State + GPI + WGI + live incident wire), OpenAPI 3.1 spec, CC BY 4.0 | 🆓 none | ✅ | ✅ |
 | **[WhatsApp Rate Cards](https://github.com/tobachat/whatsapp-api-rates#json)** | Meta's WhatsApp Business API per-message rates per country in 16 currencies, checked weekly | 🆓 none | ✅ | ✅ |
 | **[Wikidata](https://www.wikidata.org/w/api.php?action=help)** | Collaboratively edited knowledge base operated by the Wikimedia Foundation | 🔑 `OAuth` | ✅ | ❔ |
 | **[Wikipedia](https://www.mediawiki.org/wiki/API:Main_page)** | Mediawiki Encyclopedia | 🆓 none | ✅ | ❔ |
-| **[Yelp](https://www.yelp.com/developers/documentation/v3)** | Find Local Business | 🔑 `OAuth` | ✅ | ❔ |
 
 [⬅ All categories](../README.md)

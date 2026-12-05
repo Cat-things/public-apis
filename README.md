@@ -1,6 +1,6 @@
 # 📖 Public APIs, but readable
 
-**2,674 entries** across **52 categories**. Pick a category, no endless scrolling.
+**2,585 entries** across **52 categories**. Pick a category, no endless scrolling.
 
 A reformatted fork of [public-apis/public-apis](https://github.com/public-apis/public-apis).
 
@@ -20,13 +20,13 @@ A reformatted fork of [public-apis/public-apis](https://github.com/public-apis/p
 |:--|--:|--:|
 | [**Cloud Storage & File Sharing**](categories/cloud-storage-file-sharing.md) | 20 | 5 |
 | [**Continuous Integration**](categories/continuous-integration.md) | 6 | 0 |
-| [**Development**](categories/development.md) | 262 | 135 |
-| [**Documents & Productivity**](categories/documents-productivity.md) | 71 | 7 |
+| [**Development**](categories/development.md) | 254 | 132 |
+| [**Documents & Productivity**](categories/documents-productivity.md) | 68 | 7 |
 | [**MCP Servers**](categories/mcp-servers.md) | 85 | 48 |
 | [**Open Source Projects**](categories/open-source-projects.md) | 11 | 9 |
 | [**Programming**](categories/programming.md) | 7 | 2 |
-| [**Test Data**](categories/test-data.md) | 37 | 31 |
-| [**URL Shorteners**](categories/url-shorteners.md) | 21 | 10 |
+| [**Test Data**](categories/test-data.md) | 34 | 28 |
+| [**URL Shorteners**](categories/url-shorteners.md) | 20 | 10 |
 
 ## 🔒 Security & identity
 
@@ -37,7 +37,7 @@ A reformatted fork of [public-apis/public-apis](https://github.com/public-apis/p
 | [**Data Validation**](categories/data-validation.md) | 20 | 3 |
 | [**Email**](categories/email.md) | 54 | 17 |
 | [**Phone**](categories/phone.md) | 12 | 2 |
-| [**Security**](categories/security.md) | 73 | 28 |
+| [**Security**](categories/security.md) | 68 | 26 |
 | [**Tracking**](categories/tracking.md) | 12 | 3 |
 
 ## 🎮 Fun & media
@@ -45,56 +45,56 @@ A reformatted fork of [public-apis/public-apis](https://github.com/public-apis/p
 | Category | Entries | No key needed |
 |:--|--:|--:|
 | [**Animals**](categories/animals.md) | 24 | 20 |
-| [**Anime**](categories/anime.md) | 21 | 12 |
+| [**Anime**](categories/anime.md) | 20 | 11 |
 | [**Art & Design**](categories/art-design.md) | 38 | 23 |
-| [**Entertainment**](categories/entertainment.md) | 21 | 18 |
-| [**Games & Comics**](categories/games-comics.md) | 124 | 80 |
-| [**Music**](categories/music.md) | 43 | 16 |
-| [**Personality**](categories/personality.md) | 28 | 22 |
-| [**Photography**](categories/photography.md) | 41 | 10 |
-| [**Social**](categories/social.md) | 68 | 12 |
-| [**Video**](categories/video.md) | 66 | 33 |
+| [**Entertainment**](categories/entertainment.md) | 20 | 17 |
+| [**Games & Comics**](categories/games-comics.md) | 119 | 76 |
+| [**Music**](categories/music.md) | 42 | 15 |
+| [**Personality**](categories/personality.md) | 24 | 18 |
+| [**Photography**](categories/photography.md) | 37 | 9 |
+| [**Social**](categories/social.md) | 66 | 11 |
+| [**Video**](categories/video.md) | 59 | 27 |
 
 ## 📚 Knowledge & data
 
 | Category | Entries | No key needed |
 |:--|--:|--:|
-| [**Books**](categories/books.md) | 33 | 26 |
-| [**Dictionaries**](categories/dictionaries.md) | 17 | 8 |
-| [**Government**](categories/government.md) | 146 | 104 |
-| [**Machine Learning**](categories/machine-learning.md) | 68 | 15 |
-| [**News**](categories/news.md) | 26 | 7 |
-| [**Open Data**](categories/open-data.md) | 104 | 75 |
+| [**Books**](categories/books.md) | 32 | 25 |
+| [**Dictionaries**](categories/dictionaries.md) | 16 | 7 |
+| [**Government**](categories/government.md) | 143 | 102 |
+| [**Machine Learning**](categories/machine-learning.md) | 65 | 14 |
+| [**News**](categories/news.md) | 25 | 6 |
+| [**Open Data**](categories/open-data.md) | 101 | 73 |
 | [**Patent**](categories/patent.md) | 5 | 2 |
-| [**Science & Math**](categories/science-math.md) | 64 | 57 |
-| [**Text Analysis**](categories/text-analysis.md) | 20 | 1 |
+| [**Science & Math**](categories/science-math.md) | 61 | 54 |
+| [**Text Analysis**](categories/text-analysis.md) | 18 | 1 |
 
 ## 💸 Money & work
 
 | Category | Entries | No key needed |
 |:--|--:|--:|
 | [**Blockchain**](categories/blockchain.md) | 21 | 11 |
-| [**Business**](categories/business.md) | 60 | 20 |
-| [**Cryptocurrency**](categories/cryptocurrency.md) | 117 | 54 |
-| [**Currency Exchange**](categories/currency-exchange.md) | 36 | 20 |
-| [**Finance**](categories/finance.md) | 128 | 49 |
-| [**Jobs**](categories/jobs.md) | 48 | 17 |
-| [**Shopping**](categories/shopping.md) | 41 | 13 |
+| [**Business**](categories/business.md) | 59 | 20 |
+| [**Cryptocurrency**](categories/cryptocurrency.md) | 111 | 49 |
+| [**Currency Exchange**](categories/currency-exchange.md) | 34 | 18 |
+| [**Finance**](categories/finance.md) | 126 | 47 |
+| [**Jobs**](categories/jobs.md) | 44 | 16 |
+| [**Shopping**](categories/shopping.md) | 40 | 13 |
 
 ## 🌍 Real world
 
 | Category | Entries | No key needed |
 |:--|--:|--:|
-| [**Calendar**](categories/calendar.md) | 29 | 21 |
-| [**Environment**](categories/environment.md) | 36 | 21 |
+| [**Calendar**](categories/calendar.md) | 28 | 21 |
+| [**Environment**](categories/environment.md) | 35 | 21 |
 | [**Events**](categories/events.md) | 8 | 4 |
-| [**Food & Drink**](categories/food-drink.md) | 38 | 19 |
+| [**Food & Drink**](categories/food-drink.md) | 37 | 18 |
 | [**Geocoding**](categories/geocoding.md) | 126 | 61 |
-| [**Health**](categories/health.md) | 54 | 37 |
+| [**Health**](categories/health.md) | 52 | 35 |
 | [**Sports & Fitness**](categories/sports-fitness.md) | 81 | 33 |
-| [**Transportation**](categories/transportation.md) | 107 | 52 |
-| [**Vehicle**](categories/vehicle.md) | 22 | 12 |
-| [**Weather**](categories/weather.md) | 48 | 22 |
+| [**Transportation**](categories/transportation.md) | 103 | 51 |
+| [**Vehicle**](categories/vehicle.md) | 21 | 11 |
+| [**Weather**](categories/weather.md) | 47 | 21 |
 
 ## How to read the tables
 
@@ -108,5 +108,7 @@ A reformatted fork of [public-apis/public-apis](https://github.com/public-apis/p
 ## Credits
 
 All entries come from the [public-apis](https://github.com/public-apis/public-apis) contributors, with sponsorship from [APILayer](https://apilayer.com/). The original README is kept in [UPSTREAM.md](UPSTREAM.md). [MIT license](LICENSE).
+
+Dead links get removed by [scripts/check_links.py](scripts/check_links.py), see the [link report](link-report.md).
 
 To rebuild after syncing, see [scripts/build_pretty.py](scripts/build_pretty.py).

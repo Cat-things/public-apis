@@ -2,7 +2,7 @@
 
 # Books
 
-33 entries, 26 need no key.
+32 entries, 25 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -23,7 +23,6 @@
 | **[Greenlit Books](https://greenlitbooks.com/developers)** | Catalog of practical AI books with search, series, glossary and a claim ledger | 🆓 none | ✅ | ✅ |
 | **[GurbaniNow](https://github.com/GurbaniNow/api)** | Fast and Accurate Gurbani RESTful API | 🆓 none | ✅ | ❔ |
 | **[Gutendex](https://gutendex.com/)** | Web-API for fetching data from Project Gutenberg Books Library | 🆓 none | ✅ | ❔ |
-| **[KDP Intelligence](https://kdp-intelligence-api.vercel.app/docs)** | KDP niche demand scores, competition analysis and revenue estimates | 🆓 none | ✅ | ✅ |
 | **[Open Library](https://openlibrary.org/developers/api)** | Books, book covers and related data | 🆓 none | ✅ | ❌ |
 | **[OpenQuran](https://openquran.app/en/developers)** | Free AI search that returns Quran surah and verse references from a plain-language query | 🆓 none | ✅ | ❌ |
 | **[Penguin Publishing](http://www.penguinrandomhouse.biz/webservices/rest/)** | Books, book covers and related data | 🆓 none | ✅ | ✅ |

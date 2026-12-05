@@ -2,7 +2,7 @@
 
 # Calendar
 
-29 entries, 21 need no key.
+28 entries, 21 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -15,7 +15,6 @@
 | **[CountdownsHQ](https://countdownshq.com/developers)** | Dates and timezone-correct countdowns for 150+ holidays and observances in 18 countries | 🆓 none | ✅ | ✅ |
 | **[Czech Namedays Calendar](https://svatky.adresa.info)** | Lookup for a name and returns nameday date | 🆓 none | ❌ | ❔ |
 | **[EventCompletion](https://eventcompletion.com/agents)** | Source-verified dates for sports events, festivals and French school holidays | 🆓 none | ✅ | ❌ |
-| **[Festivo Public Holidays](https://docs.getfestivo.com/docs/products/public-holidays-api/intro)** | Fastest and most advanced public holiday and observance service on the market | 🔑 `apiKey` | ✅ | ✅ |
 | **[Google Calendar](https://developers.google.com/google-apps/calendar/)** | Display, create and modify Google calendar events | 🔑 `OAuth` | ✅ | ❔ |
 | **[Hebrew Calendar](https://www.hebcal.com/home/developer-apis)** | Convert between Gregorian and Hebrew, fetch Shabbat and Holiday times, etc | 🆓 none | ❌ | ❔ |
 | **[HolidayExplore](https://holidayexplore.com/api-docs/)** | Global public holidays and bank closures | 🆓 none | ✅ | ✅ |

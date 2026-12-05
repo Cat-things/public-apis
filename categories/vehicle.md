@@ -2,7 +2,7 @@
 
 # Vehicle
 
-22 entries, 12 need no key.
+21 entries, 11 need no key.
 
 | API | What it does | Auth | HTTPS | CORS |
 |:--|:--|:--|:-:|:-:|
@@ -26,7 +26,6 @@
 | **[SalvageAlert](https://salvagealert.com/developers/docs)** | IAA, Copart and GovDeals salvage auction lots, VIN history and buyer-fee estimates | 🔑 `apiKey` | ✅ | ❌ |
 | **[Smartcar](https://smartcar.com/docs/)** | Lock and unlock vehicles and get data like odometer reading and location. Works on most new cars | 🔑 `OAuth` | ✅ | ✅ |
 | **[TransparentCars](https://transparent.pt/en/api)** | Fair-price valuation and yearly road tax (IUC) for used cars in Portugal | 🆓 none | ✅ | ✅ |
-| **[Wheelwise](https://cars.limoja.ai/api/search?q=BMW&limit=1)** | UK used-car listings with fair-price grade, 36-month resale forecast and monthly cost per advert | 🆓 none | ✅ | ❌ |
 | **[WhichTrim](https://whichtrim.com/developers/)** | US vehicle recalls, complaints, fuel economy, crash ratings, service bulletins and VIN decoding | 🔑 `apiKey` | ✅ | ✅ |
 
 [⬅ All categories](../README.md)
